@@ -22,7 +22,7 @@
     ],
     "description": "A Code System for eRS specific error codes",
     "copyright": "Copyright © 2022 NHS Digital",
-    "caseSensitive": "true",
+    "caseSensitive": true,
     "content": "complete",
     "concept":  [
         {
