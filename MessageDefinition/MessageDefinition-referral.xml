@@ -10,12 +10,12 @@
     <title value="Patient Referral/Handover" />
     <status value="active" />
     <date value="2021-07-28" />
+    <description value="Patient referral"/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="referral" />
         <display value="Patient Referral" />
     </eventCoding>
-     <description value="Patient referral"/>
     <category value="consequence" />
     <focus>
         <code value="ServiceRequest" />

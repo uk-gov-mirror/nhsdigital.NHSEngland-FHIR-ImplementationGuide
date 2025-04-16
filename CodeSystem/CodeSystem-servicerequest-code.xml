@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeSystem xmlns="http://hl7.org/fhir">
-    <url value="https://fhir.nhs.uk/CodeSystem/ServiceRequest-Code"/>
     <id value="2bd0445d-f072-40dd-ab42-ec13b55f8dcb"/>
+    <url value="https://fhir.nhs.uk/CodeSystem/ServiceRequest-Code"/>
     <identifier>
         <system value="https://fhir.nhs.uk/identifier/CodeSystem"/>
         <value value="ServiceRequest-Code"/>

@@ -93,7 +93,15 @@
                     "unit": "pre-filled disposable injection",
                     "code": "3318611000001103"
                 },
-                "reportOrigin": {},
+                "reportOrigin": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/immunization-origin",
+                            "code": "provider",
+                            "display": "Other Provider"
+                        }
+                    ]
+                },
                 "performer": [
                     {
                         "actor": {
@@ -210,7 +218,15 @@
                     "unit": "pre-filled disposable injection",
                     "code": "3318611000001103"
                 },
-                "reportOrigin": {},
+                "reportOrigin": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/immunization-origin",
+                            "code": "provider",
+                            "display": "Other Provider"
+                        }
+                    ]
+                },
                 "performer": [
                     {
                         "actor": {

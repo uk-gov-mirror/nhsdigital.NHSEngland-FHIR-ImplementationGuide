@@ -78,11 +78,11 @@
         <targetProfile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest-Medication" />
         <aggregation value="bundled" />
       </type>
-       <binding>
+      <mustSupport value="true" />
+      <binding>
         <strength value="extensible" />
         <valueSet value="https://fhir.nhs.uk/ValueSet/NHSDigital-MedicationCode" />
       </binding>
-      <mustSupport value="true" />
     </element>
     <element id="MedicationRequest.groupIdentifier">
       <path value="MedicationRequest.groupIdentifier" />

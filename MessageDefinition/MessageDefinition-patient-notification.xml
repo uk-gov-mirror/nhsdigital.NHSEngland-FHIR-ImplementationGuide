@@ -6,8 +6,8 @@
         <value value="c5f14f39-3c68-4a93-ae31-b98f6fddfef5" />
     </identifier>
     <version value="1.0.0" />
-    <title value="Patient Notification" />
     <name value="PatientNotification" />
+    <title value="Patient Notification" />
     <status value="active" />
     <date value="2020-10-29" />
     <description value="Changes to a patient resource/demographics"/>

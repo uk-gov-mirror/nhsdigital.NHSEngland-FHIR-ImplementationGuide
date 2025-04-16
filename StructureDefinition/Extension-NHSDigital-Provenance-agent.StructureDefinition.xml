@@ -3,8 +3,8 @@
   <id value="67329733-af3b-40f1-95f8-a83812dc0a43" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-Provenance-agent" />
   <name value="ExtensionProvenanceAgent" />
-  <status value="draft" />
   <version value="1.0.1" />
+  <status value="draft" />
   <date value="2024-08-14T13:51:00+00:00" />
   <fhirVersion value="4.0.1" />
   <mapping>

@@ -18,7 +18,16 @@
             ]
         },
         {
-            "url": "https://fhir.nhs.uk/StructureDefinition/Extension-eRS-ServiceRequest-State"
+            "url": "https://fhir.nhs.uk/StructureDefinition/Extension-eRS-ServiceRequest-State",
+            "extension": [
+                {
+                    "url": "state",
+                    "valueCoding" : {
+                        "system": "https://fhir.nhs.uk/CodeSystem/eRS-ReferralState",
+                        "code": "TRIAGE_RESPONSE"
+                    }
+                }
+            ]
         }
     ],
     "contained": [

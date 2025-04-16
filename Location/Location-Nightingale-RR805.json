@@ -50,16 +50,14 @@
         }
     ],
     "name": "NHS NIGHTINGALE HOSPITAL YORKSHIRE AND THE HUMBER",
-    "address": [
-        {
-            "line": [
-                "KINGS ROAD"
-            ],
-            "city": "HARROGATE",
-            "postalCode": "HG1 5LA",
-            "country": "ENGLAND"
-        }
-    ],
+    "address": {
+        "line": [
+            "KINGS ROAD"
+        ],
+        "city": "HARROGATE",
+        "postalCode": "HG1 5LA",
+        "country": "ENGLAND"
+    },
     "managingOrganization": {
         "reference": "https://directory.spineservices.nhs.uk/R4/Organization/RR8",
         "identifier": {

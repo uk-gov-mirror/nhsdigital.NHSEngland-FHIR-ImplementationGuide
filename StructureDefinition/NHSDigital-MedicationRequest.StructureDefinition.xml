@@ -3,8 +3,8 @@
   <id value="db5e6fcc-2f29-42a8-ab29-18faa469d032" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
   <name value="NHSDigitalMedicationRequest" />
-  <status value="draft" />
   <version value="1.0.1" />
+  <status value="draft" />
   <date value="2024-08-14T13:51:00+00:00" />
   <fhirVersion value="4.0.1" />
   <kind value="resource" />

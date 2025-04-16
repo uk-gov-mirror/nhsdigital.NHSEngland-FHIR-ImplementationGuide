@@ -60,6 +60,12 @@
                         <display value="Vital Signs" />
                     </coding>
                 </category>
+                <subject>
+                    <identifier>
+                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
+                        <value value="9378954317"/>
+                    </identifier>
+                </subject>
                 <code>
                     <coding>
                         <system value="http://snomed.info/sct" />
@@ -72,12 +78,6 @@
                         <display value="Respiratory Rate" />
                     </coding>
                 </code>
-                <subject>
-                    <identifier>
-                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
-                        <value value="9378954317"/>
-                    </identifier>
-                </subject>
                 <encounter>
                     <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
                 </encounter>
@@ -129,9 +129,6 @@
                         <value value="9378954317"/>
                     </identifier>
                 </subject>
-                <encounter>
-                    <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
-                </encounter>
                 <code>
                     <coding>
                         <system value="http://snomed.info/sct" />
@@ -144,6 +141,9 @@
                         <display value="Oxygen Saturation" />
                     </coding>
                 </code>
+                <encounter>
+                    <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
+                </encounter>
                 <effectiveDateTime value="2023-02-01T12:45:00Z"/>
                 <performer>
                     <identifier>
@@ -186,6 +186,12 @@
                         <display value="Vital Signs" />
                     </coding>
                 </category>
+                <subject>
+                    <identifier>
+                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
+                        <value value="9378954317"/>
+                    </identifier>
+                </subject>
                 <code>
                     <coding>
                         <system value="http://snomed.info/sct" />
@@ -198,12 +204,6 @@
                         <display value="Blood pressure panel with all children optional" />
                     </coding>
                 </code>
-                <subject>
-                    <identifier>
-                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
-                        <value value="9378954317"/>
-                    </identifier>
-                </subject>
                 <encounter>
                     <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
                 </encounter>
@@ -283,6 +283,12 @@
                         <display value="Vital Signs" />
                     </coding>
                 </category>
+                <subject>
+                    <identifier>
+                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
+                        <value value="9378954317"/>
+                    </identifier>
+                </subject>
                 <code>
                     <coding>
                         <system value="http://snomed.info/sct" />
@@ -295,12 +301,6 @@
                         <display value="Heart rate" />
                     </coding>
                 </code>
-                <subject>
-                    <identifier>
-                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
-                        <value value="9378954317"/>
-                    </identifier>
-                </subject>
                 <encounter>
                     <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
                 </encounter>
@@ -346,6 +346,12 @@
                         <display value="Vital Signs" />
                     </coding>
                 </category>
+                <subject>
+                    <identifier>
+                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
+                        <value value="9378954317"/>
+                    </identifier>
+                </subject>
                 <code>
                     <coding>
                         <system value="http://snomed.info/sct" />
@@ -358,12 +364,6 @@
                         <display value="Body temperature" />
                     </coding>
                 </code>
-                <subject>
-                    <identifier>
-                        <system value="https://fhir.nhs.uk/Id/nhs-number"/>
-                        <value value="9378954317"/>
-                    </identifier>
-                </subject>
                 <encounter>
                     <reference value="urn:uuid:afa74963-7ba1-430f-8ff5-d621108a2617"/>
                 </encounter>

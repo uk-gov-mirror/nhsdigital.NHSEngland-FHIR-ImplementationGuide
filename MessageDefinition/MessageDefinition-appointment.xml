@@ -6,16 +6,16 @@
         <value value="64011859-32d9-4fd2-abc2-00e31a15b5fc" />
     </identifier>
     <version value="1.0.0" />
-    <title value="Patient Appointment" />
     <name value="PatientAppointment" />
+    <title value="Patient Appointment" />
     <status value="active" />
     <date value="2021-06-08" />
+    <description value="Used create an appointment."/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="appointment" />
         <display value="Appointment" />
     </eventCoding>
-     <description value="Used create an appointment."/>
     <category value="consequence" />
     <focus>
         <code value="Appointment" />
