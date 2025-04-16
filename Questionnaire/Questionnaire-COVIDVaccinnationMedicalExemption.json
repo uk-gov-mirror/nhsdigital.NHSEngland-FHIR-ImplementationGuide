@@ -14,11 +14,9 @@
             "type": "choice",
             "code": [
                 {
-                    "valueCoding": {
-                        "system": "http://snomed.info/sct",
-                        "code": "308643009",
-                        "display": "Application status"
-                    }
+                    "system": "http://snomed.info/sct",
+                    "code": "308643009",
+                    "display": "Application status"
                 }
             ],
             "extension": [
