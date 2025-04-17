@@ -6,8 +6,8 @@
         <value value="64011859-32d9-4fd2-abc2-00e31a15b5fc" />
     </identifier>
     <version value="1.0.0" />
-    <title value="Patient Documents" />
     <name value="PatientDocument" />
+    <title value="Patient Documents" />
     <status value="active" />
     <date value="2021-04-23" />
     <eventCoding>

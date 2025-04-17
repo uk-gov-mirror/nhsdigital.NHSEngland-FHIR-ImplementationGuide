@@ -10,12 +10,12 @@
     <title value="Vaccinations notification" />
     <status value="active" />
     <date value="2020-11-21" />
+    <description value="Notification of immunisations."/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="vaccinations" />
         <display value="Vaccinations" />
     </eventCoding>
-     <description value="Notification of immunisations."/>
     <category value="notification" />
     <focus>
         <code value="Immunization" />

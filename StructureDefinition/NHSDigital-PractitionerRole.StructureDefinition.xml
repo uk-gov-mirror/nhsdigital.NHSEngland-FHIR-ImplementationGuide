@@ -3,8 +3,8 @@
   <id value="51533f7f-1fa3-4866-a200-01618d377455" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-PractitionerRole" />
   <name value="NHSDigitalPractitionerRole" />
-  <status value="draft" />
   <version value="1.0.1" />
+  <status value="draft" />
   <date value="2024-08-14T13:51:00+00:00" />
   <fhirVersion value="4.0.1" />
   <kind value="resource" />

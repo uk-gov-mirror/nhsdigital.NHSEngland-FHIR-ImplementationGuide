@@ -4,8 +4,8 @@
     <url value="https://fhir.nhs.uk/ValueSet/DM-prescription-release-rejection-reason"/>
     <version value="16.34"/>
     <name value="DMprescriptionreleaserejectionreason"/>
-    <date value="2021-06-03"/>
     <status value="draft"/>
+    <date value="2021-06-03"/>
     <description value="DM prescription release rejection reason"/>
     <compose>
         <include>

@@ -19,8 +19,8 @@
     <description value="Use this operation to download prescriptions from Spine before it is dispensed. You can download a single prescription using the prescription's ID, or download up to 25 prescriptions (per request) nominated to a dispenser using the dispenser's ODS code. The operation will return prescriptions passing signature validation as a collection of Prescription-Order bundles and/or error messages for Prescriptions failing signature validation as a collection of OperationOutcome resources (with the prescription-order messages attached as supportingInfo"></description>
     <code value="release"></code>
     <comment value="Only one of the parameters group-identifier and owner MUST be provided. This operation performs both a query on the message queue and updates the status of returned prescriptions."></comment>
-    <resource value="Task"></resource>
     <affectsState value="true" />
+    <resource value="Task"></resource>
     <system value="false"></system>
     <type value="true"></type>
     <instance value="false"></instance>

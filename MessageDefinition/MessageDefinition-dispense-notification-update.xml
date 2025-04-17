@@ -10,12 +10,12 @@
     <title value="Pharmacy/Treatment Dispense Update"></title>
     <status value="retired"></status>
     <date value="2022-03-01"></date>
+    <description value="Notification of medication dispenses."/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event"></system>
         <code value="dispense-notification-update"></code>
         <display value="Dispense Notification Update"></display>
     </eventCoding>
-     <description value="Notification of medication dispenses."/>
     <category value="notification"></category>
     <focus>
         <code value="MedicationDispense"></code>

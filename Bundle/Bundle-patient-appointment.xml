@@ -11,14 +11,14 @@
         <resource>
             <MessageHeader>
                 <!-- MESH mailbox ID of message sender -->
-                <source>
-                    <endpoint value="urn:nhs-uk:addressing:ods:RR8" />
-                </source>
                 <eventCoding>
                     <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
                     <code value="appointment" />
                     <display value="Appointment" />
                 </eventCoding>
+                <source>
+                    <endpoint value="urn:nhs-uk:addressing:ods:RR8" />
+                </source>
                 <sender>
                     <identifier>
                         <system value="https://fhir.nhs.uk/Id/ods-organization-code" />

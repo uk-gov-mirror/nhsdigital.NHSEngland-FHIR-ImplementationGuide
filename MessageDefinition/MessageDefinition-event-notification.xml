@@ -10,12 +10,12 @@
     <title value="Subscription Event notification" />
     <status value="active" />
     <date value="2022-01-07" />
+    <description value="Notification of events."/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="notification" />
         <display value="Event Notification" />
     </eventCoding>
-     <description value="Notification of events."/>
     <category value="notification" />
     <focus>
         <code value="Parameters" />

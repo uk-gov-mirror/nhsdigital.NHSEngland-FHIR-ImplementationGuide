@@ -10,12 +10,12 @@
     <title value="Observation messages" />
     <status value="active" />
     <date value="2021-07-07" />
+    <description value="Unsolicited transmission of an observation message. If a Patient resource is not supplied, a NHS Number must be present in the DiaganosticReport and Observations"/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="unsolicited-observations" />
         <display value="Unsolicited Observations" />
     </eventCoding>
-    <description value="Unsolicited transmission of an observation message. If a Patient resource is not supplied, a NHS Number must be present in the DiaganosticReport and Observations"/>
     <category value="notification" />
     <focus>
         <code value="DiagnosticReport" />

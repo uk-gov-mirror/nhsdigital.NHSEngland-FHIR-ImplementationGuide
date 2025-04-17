@@ -62,12 +62,10 @@
                 }
             ],
             "individual": {
-                "identifier": [
-                    {
-                        "system": "https://fhir.nhs.uk/Id/gmc-number",
-                        "value": "C12345678"
-                    }
-                ],
+                "identifier": {
+                    "system": "https://fhir.nhs.uk/Id/gmc-number",
+                    "value": "C12345678"
+                },
                 "display": "Dr Sandra Goose"
             }
         }

@@ -10,12 +10,12 @@
     <title value="Unsolicitied Task Message" />
     <status value="active" />
     <date value="2021-07-07" />
+    <description value="Unsolicited transmission of a task message"/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="unsolicited-action" />
         <display value="Unsolicited Action" />
     </eventCoding>
-    <description value="Unsolicited transmission of a task message"/>
     <category value="notification" />
     <focus>
         <code value="Task" />

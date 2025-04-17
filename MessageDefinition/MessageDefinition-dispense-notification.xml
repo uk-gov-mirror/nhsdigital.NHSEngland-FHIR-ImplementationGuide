@@ -10,12 +10,12 @@
     <title value="Pharmacy/Treatment Dispense"></title>
     <status value="active"></status>
     <date value="2020-10-02"></date>
+    <description value="Notification of dispensed medication"/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event"></system>
         <code value="dispense-notification"></code>
         <display value="Dispense Notification"></display>
     </eventCoding>
-    <description value="Notification of dispensed medication"/>
     <category value="notification"></category>
     <focus>
         <code value="MedicationDispense"></code>

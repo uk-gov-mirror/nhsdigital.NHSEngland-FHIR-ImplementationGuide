@@ -49,7 +49,7 @@
                         "part" : [
                             {
                                 "name": "eventNumber",
-                                "valueInteger": "1"
+                                "valueInteger": 1
                             },
                             {
                                 "name": "timestamp",

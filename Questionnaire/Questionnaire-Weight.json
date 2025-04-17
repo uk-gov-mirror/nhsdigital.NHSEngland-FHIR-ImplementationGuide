@@ -26,13 +26,11 @@
       "type": "quantity",
       "answerOption": [
         {
-          "valueCoding": [
-            {
-              "system": "http://unitsofmeasure.org",
-              "code": "kg",
-              "display": "kilogram"
-            }
-          ]
+          "valueCoding": {
+            "system": "http://unitsofmeasure.org",
+            "code": "kg",
+            "display": "kilogram"
+          }
         }
       ]
     }

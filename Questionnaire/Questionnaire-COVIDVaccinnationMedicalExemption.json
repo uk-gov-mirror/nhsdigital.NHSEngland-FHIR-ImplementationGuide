@@ -12,7 +12,13 @@
     "item": [
         {
             "type": "choice",
-            "code": [],
+            "code": [
+                {
+                    "system": "http://snomed.info/sct",
+                    "code": "308643009",
+                    "display": "Application status"
+                }
+            ],
             "extension": [
                 {
                     "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
