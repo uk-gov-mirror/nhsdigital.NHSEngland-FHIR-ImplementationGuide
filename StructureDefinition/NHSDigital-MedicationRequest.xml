@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="db5e6fcc-2f29-42a8-ab29-18faa469d032" />
+  <id value="NHSDigital-MedicationRequest" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
+  <version value="1.0.2" />
   <name value="NHSDigitalMedicationRequest" />
-  <version value="1.0.1" />
+  <title value="NHS Digital MedicationRequest" />
   <status value="draft" />
-  <date value="2024-08-14T13:51:00+00:00" />
+  <date value="2025-04-03T13:51:00+00:00" />
+  <publisher value="NHS England" />
+  <contact>
+    <name value="NHS England" />
+    <telecom>
+      <system value="email" />
+      <value value="interoperabilityteam@nhs.net" />
+      <use value="work" />
+      <rank value="1" />
+    </telecom>
+  </contact>
+  <description value="This profile defines the NHS England constraints and extensions on the International FHIR resource [MedicationRequest](https://hl7.org/fhir/R4/medicationrequest.html)." />
+  <purpose value="This profile is used to facilitate the management of the request lifecyle processes of a prescription." />
+  <copyright value="Copyright &amp;#169; 2025+ NHS England Licensed under the Apache License, Version 2.0 (the \&amp;quot;License\&amp;quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \&amp;quot;AS IS\&amp;quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7&amp;#174; FHIR&amp;#174; standard Copyright &amp;#169; 2011+ HL7 The HL7&amp;#174; FHIR&amp;#174; standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html." />
   <fhirVersion value="4.0.1" />
   <kind value="resource" />
   <abstract value="false" />
@@ -128,10 +142,6 @@
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory" />
       </type>
       <mustSupport value="true" />
-    </element>
-    <element id="MedicationRequest.extension:prescriptionTaskStatusReason.extension">
-      <path value="MedicationRequest.extension.extension" />
-      <min value="1" />
     </element>
     <element id="MedicationRequest.extension:NHSBSAprescriptionType">
       <path value="MedicationRequest.extension" />
@@ -346,7 +356,6 @@
     <element id="MedicationRequest.requester">
       <path value="MedicationRequest.requester" />
       <definition value="The requester must contain a resource reference to the Practitioner who has electronically signed the prescription.&#xD;&#xA;&#xD;&#xA;If the `requester` can not take responsibility for the prescription, i.e. they would not be the prescriber on the FP10. Then the **extension responsiblePractitioner** must be populated.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;requester&quot;: {&#xD;&#xA;    &quot;reference&quot;: &quot;urn:uuid:56166769-c1c4-4d07-afa8-132b5dfca666&quot;&#xD;&#xA;},&#xD;&#xA;```" />
-      <min value="1" />
       <type>
         <code value="Reference" />
         <targetProfile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-PractitionerRole" />

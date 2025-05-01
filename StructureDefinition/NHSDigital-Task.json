@@ -1,10 +1,29 @@
 {
   "resourceType": "StructureDefinition",
+  "id": "NHSDigital-Task",
   "url": "https://fhir.nhs.uk/StructureDefinition/NHSDigital-Task",
+  "version": "1.1.0",
   "name": "NHSDigitalTask",
+  "title": "NHS Digital Task",
   "status": "draft",
-  "version": "1.0.1",
-  "date": "2024-08-14T13:51:00+00:00",
+  "date": "2025-04-03T13:51:00+00:00",
+  "publisher": "NHS England",
+  "contact": [
+    {
+      "name": "NHS England",
+      "telecom": [
+        {
+          "system": "email",
+          "value": "interoperabilityteam@nhs.net",
+          "use": "work",
+          "rank": 1
+        }
+      ]
+    }
+  ],
+  "description": "This profile defines the NHS England constraints and extensions on the International FHIR resource [Task](https://hl7.org/fhir/R4/task.html).",
+  "purpose": "A task resource describes an activity that can be performed and tracks the state of completion of that activity. It is a representation that an activity should be or has been initiated, and eventually, represents the successful or unsuccessful completion of that activity.",
+  "copyright": "Copyright &#169; 2025+ NHS England Licensed under the Apache License, Version 2.0 (the \\&quot;License\\&quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \\&quot;AS IS\\&quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7&#174; FHIR&#174; standard Copyright &#169; 2011+ HL7 The HL7&#174; FHIR&#174; standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -20,26 +39,11 @@
         "comment": "Task has three main uses: \r\n\r\n- basic delivery of an order resource (e.g. MedicationRequest or ServiceRequest)\r\n- minor workflow requests (e.g. phone patient, complete form or validate a referral)\r\n- workflow support (centred around complex workflow support and may involves a workflow engine)\r\n\r\n##### Order Fulfilment\r\n\r\nCentres on the fulfilment of the order. It does not contain the order details which are held in a referenced request resource. \r\nIn the diagram below the recipient or fulfiller of the order uses FHIR Task to accept or reject the order, it also uses Task to send `event` updates. \r\nNote the fulfiller will use other resources to record the details of the fulfilment such as MedicationDispense for a MedicationRequest.\r\n\r\n<img src=\"https://raw.githubusercontent.com/NHSDigital/NHSDigital-FHIR-ImplementationGuide/master/Diagams/Task-Deliver.PNG\" width=\"60%\"/>\r\n\r\nExamples:\r\n\r\n| Task.code | Task.status | Task.focus | Task.requester | Meaning | \r\n|--|--|--|--|\r\n| fulfill | rejected | MedicationRequest | dispenser | The dispenser is rejecting the fulfilment/deliver of a referenced MedicationRequest. The MedicationRequest is not cancelled |\r\n| fullfill | cancelled | MedicationRequest | any | The requested fulfilment of the MedicationRequest is cancelled. The referenced MedicationRequest is not cancelled |\r\n| fullfill | accepted | MedicationRequest | dispenser | The dispenser is taking responsibility of fulfilling the referenced MedicationRequest. |\r\n| fullfill | completed | MedicationRequest | dispenser | The requested fulfilment of the MedicationRequest is completed. The referenced MedicationRequest can now be changed to completed. |\r\n\r\nSee the section on `status` for more details.\r\n\r\n<br/>\r\n\r\n##### Minor Workflow Requests\r\n\r\nThis is used to implement additional around an order or to record specific workflow requests. These may not have a focused resource reference. It is anticipated they are coded using SNOMED CT.\r\n\r\n<img src=\"https://raw.githubusercontent.com/NHSDigital/NHSDigital-FHIR-ImplementationGuide/master/Diagams/Task-Action.PNG\" width=\"60%\"/>\r\nExamples:\r\n\r\n| Task.code | Task.focus | Task.requester | Task.owner | Task.reasonCode | Meaning |\r\n|--|--|--|--|--|\r\n| 413292001 Assessment for referral | ServiceRequest | referrer |  clinician | 3457005 Patient Referral | Check the referenced referral is valid. |  \r\n| 182836005 Review of medication |  | clinician | GP | 151715009 Emergency admission, asthma  | Request to review medication following an emergency admission. |  \r\n| 103742009 Renewal of prescription | MedicationRequest | patient | GP |   | Request for a reissue/refill of a medication |  \r\n| 324861000000109 Review of patient laboratory test report | DiagnosticReport | consultant | |   | Request for a lab report to be reviewed. See also <a href=\"https://nhsconnect.github.io/CareConnectAPI/engage_poc_uhscc.html\">UHS Lab Reports</a> | \r\n\r\nThe Task.status can be used to indicate fulfilment/delivery status.\r\n\r\n\r\n\r\n<br/>\r\n\r\n##### Workflow Support\r\n\r\nMore advanced workflow is supported, this adds in the use of Task.input and Task.output. This allows the passage of inputs and outputs which may be found in automated workflow activities.\r\n\r\nThe diagram below is from an acute trusts handling of a received eRS referral request. Each process communicates via the FHIR Task, the first process takes the eRS referral and gets the referral letter from eRS, these are then passed to the clinician for triage. Once triaged, the clinician creates a book appointment Task which the admin's action.\r\n\r\n<img src=\"https://raw.githubusercontent.com/NHSDigital/NHSDigital-FHIR-ImplementationGuide/master/Diagams/Task-automated.PNG\" width=\"60%\"/>"
       },
       {
-        "id": "Task.extension",
-        "path": "Task.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "rules": "open"
-        },
-        "min": 0
-      },
-      {
         "id": "Task.extension:agent",
         "path": "Task.extension",
         "sliceName": "agent",
         "short": "Provenance of the resource",
         "definition": "Is used as the author on request resources.",
-        "min": 0,
         "max": "1",
         "type": [
           {
@@ -57,7 +61,6 @@
         "sliceName": "prescription",
         "short": "EPS Patient Tracker extension",
         "definition": "```json\r\n\"extension\":  [\r\n        {\r\n            \"url\": \"https://fhir.nhs.uk/StructureDefinition/Extension-EPS-Prescription\",\r\n            \"extension\":  [\r\n                {\r\n                    \"url\": \"courseOfTherapyType\",\r\n                    \"valueCoding\": {\r\n                        \"system\": \"http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy\",\r\n                        \"code\": \"acute\",\r\n                        \"display\": \"Acute\"\r\n                    }\r\n                }\r\n            ]\r\n        }\r\n    ],\r\n```",
-        "min": 0,
         "max": "1",
         "type": [
           {
@@ -75,7 +78,6 @@
         "sliceName": "repeatInformation",
         "short": "Used in the EPS Prescription Tracker",
         "definition": "```json\r\n\"extension\": [\r\n        {\r\n            \"url\": \"https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation\",\r\n            \"extension\": [\r\n                {\r\n                    \"url\": \"numberOfRepeatsAllowed\",\r\n                    \"valueUnsignedInt\": 6\r\n                },\r\n                {\r\n                    \"url\": \"numberOfRepeatsIssued\",\r\n                    \"valueUnsignedInt\": 2\r\n                }\r\n            ]\r\n        },\r\n```",
-        "min": 0,
         "max": "1",
         "type": [
           {
@@ -110,6 +112,15 @@
         "id": "Task.statusReason",
         "path": "Task.statusReason",
         "definition": "**For EPS only**\r\n\r\n| reasonCode | focus | status | CodeSystem |\r\n|--|--|--|--|\r\n| 373784005 - Dispensing medication | `dispense-notification` | `cancelled` | [https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-withdraw-reason](https://simplifier.net/resolve?target=simplifier&scope=uk.nhsdigital.r4&canonical=https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-withdraw-reason) |\r\n| 33633005 - Prescription of drug | `prescription-order` | `rejected` / `cancelled` / `failed` |  [https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-return-status-reason](https://simplifier.net/resolve?target=simplifier&scope=uk.nhsdigital.r4&canonical=https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-return-status-reason) |\r\n\r\n```json\r\n\"statusReason\": [{\r\n        \"coding\":  [\r\n            {\r\n                \"system\": \"https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-withdraw-reason\",\r\n                \"code\": \"DA\",\r\n                \"display\": \"Dosage Amendments\"\r\n            }\r\n        ]\r\n    }]\r\n```"
+      },
+      {
+        "id": "Task.businessStatus",
+        "path": "Task.businessStatus",
+        "short": "The new business status of the prescription, as a result of update activity.",
+        "binding": {
+          "strength": "preferred",
+          "valueSet": "https://fhir.nhs.uk/ValueSet/DM-prescription-task-status-reason"
+        }
       },
       {
         "id": "Task.intent",

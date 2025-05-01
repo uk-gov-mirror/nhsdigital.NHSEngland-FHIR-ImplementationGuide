@@ -1,54 +1,77 @@
-<CodeSystem xmlns="http://hl7.org/fhir">
-    <id value="34b24505-0e71-4df0-afae-2bdaaac41fccn" />
-    <url value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
-    <identifier>
-        <system value="https://fhir.nhs.uk/identifier/CodeSystem" />
-        <value value="EPS-task-business-status" />
-    </identifier>
-    <version value="1.0.1" />
-    <name value="EPSPrescriptionBusinessStatus" />
-    <title value="EPS Prescription (Business) Status" />
-    <status value="draft" />
-    <experimental value="true" />
-    <date value="2020-11-24" />
-    <publisher value="NHS Digital" />
+<CodeSystem xmlns='http://hl7.org/fhir'>
+    <id value='England-EPSPrescriptionStatus' />
+    <url value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+    <version value='1.1.0' />
+    <name value='EnglandEPSPrescriptionStatus' />
+    <title value='England EPS Prescription Status' />
+    <status value='draft' />
+    <date value='2025-04-11' />
+    <publisher value='NHS England' />
     <contact>
-        <name value="Interoperability Team" />
+        <name value='NHS England' />
         <telecom>
-          <system value="email" />
-          <value value="interoperabilityteam@nhs.net" />
-          <use value="work" />
+            <system value='email' />
+            <value value='interoperabilityteam@nhs.net' />
+            <use value='work' />
+            <rank value='1' />
         </telecom>
-      </contact>
-    <description value="Describes the status of a prescription or of an item on a prescription." />
-    <caseSensitive value="true" />
-    <content value="complete" />
+    </contact>
+    <description
+        value='A CodeSystem used to identify the status of a prescription or the status of an item on a prescription.' />
+    <copyright
+        value='Copyright © 2025+ HL7 UK Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7® FHIR® standard Copyright © 2011+ HL7 The HL7® FHIR® standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html.' />
+    <caseSensitive value='true' />
+    <content value='complete' />
     <concept>
-        <code value="0001"></code>
-        <display value="To be Dispensed" />
+        <code value='0000' />
+        <display value='Awaiting Release Ready' />
     </concept>
     <concept>
-        <code value="0002"></code>
-        <display value="With Dispenser" />
+        <code value='0001' />
+        <display value='To be Dispensed' />
     </concept>
     <concept>
-        <code value="0003"></code>
-        <display value="With Dispenser - Active" />
+        <code value='0002' />
+        <display value='With Dispenser' />
     </concept>
     <concept>
-        <code value="0004"></code>
-        <display value="Expired" />
+        <code value='0003' />
+        <display value='With Dispenser - Active' />
     </concept>
     <concept>
-        <code value="0005"></code>
-        <display value="Cancelled" />
+        <code value='0004' />
+        <display value='Expired' />
     </concept>
     <concept>
-        <code value="0006"></code>
-        <display value="Dispensed" />
+        <code value='0005' />
+        <display value='Cancelled' />
     </concept>
     <concept>
-        <code value="0007"></code>
-        <display value="Not Dispensed" />
-    </concept> 
+        <code value='0006' />
+        <display value='Dispensed' />
+    </concept>
+    <concept>
+        <code value='0007' />
+        <display value='Not Dispensed' />
+    </concept>
+    <concept>
+        <code value='0008' />
+        <display value='Claimed' />
+    </concept>
+    <concept>
+        <code value='0009' />
+        <display value='No Claimed' />
+    </concept>
+    <concept>
+        <code value='9000' />
+        <display value='Repeat Dispense Future Instance' />
+    </concept>
+    <concept>
+        <code value='9001' />
+        <display value='Future Dated Prescription' />
+    </concept>
+    <concept>
+        <code value='9005' />
+        <display value='Pending Cancellation' />
+    </concept>
 </CodeSystem>

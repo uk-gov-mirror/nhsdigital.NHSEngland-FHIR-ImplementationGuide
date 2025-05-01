@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="cb27c46c-ea79-4609-8a79-efa1e799755c"/>
+  <id value="Extension-DM-PrescriptionStatusHistory" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory" />
+  <version value="0.2.0" />
   <name value="ExtensionDMPrescriptionStatusHistory" />
+  <title value="Extension DM Prescription Status History" />
   <status value="draft" />
+  <date value="2025-04-03" />
+  <publisher value="NHS England" />
+  <contact>
+    <name value="NHS England" />
+    <telecom>
+      <system value="email" />
+      <value value="interoperabilityteam@nhs.net" />
+      <use value="work" />
+      <rank value="1" />
+    </telecom>
+  </contact>
+  <description value="An extension use to record the status of a prescription." />
+  <purpose value="An extension use to record the status of a prescription." />
+  <copyright value="Copyright &amp;#169; 2025+ NHS England Licensed under the Apache License, Version 2.0 (the \&amp;quot;License\&amp;quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \&amp;quot;AS IS\&amp;quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7&amp;#174; FHIR&amp;#174; standard Copyright &amp;#169; 2011+ HL7 The HL7&amp;#174; FHIR&amp;#174; standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html." />
   <fhirVersion value="4.0.1" />
   <mapping>
     <identity value="rim" />
@@ -16,24 +32,26 @@
     <type value="element" />
     <expression value="MedicationRequest" />
   </context>
+  <context>
+    <type value="element" />
+    <expression value="RequestGroup" />
+  </context>
   <type value="Extension" />
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension" />
   <derivation value="constraint" />
   <differential>
     <element id="Extension.extension">
       <path value="Extension.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
+      <min value="1" />
     </element>
     <element id="Extension.extension:statusDate">
       <path value="Extension.extension" />
       <sliceName value="statusDate" />
       <max value="1" />
+    </element>
+    <element id="Extension.extension:statusDate.extension">
+      <path value="Extension.extension.extension" />
+      <max value="0" />
     </element>
     <element id="Extension.extension:statusDate.url">
       <path value="Extension.extension.url" />
@@ -49,11 +67,15 @@
       <path value="Extension.extension" />
       <sliceName value="status" />
       <min value="1" />
-      <max value="1" />
       <binding>
         <strength value="required" />
+        <description value="An extension use to record the status of a prescription." />
         <valueSet value="https://fhir.nhs.uk/ValueSet/DM-prescription-task-status-reason" />
       </binding>
+    </element>
+    <element id="Extension.extension:status.extension">
+      <path value="Extension.extension.extension" />
+      <max value="0" />
     </element>
     <element id="Extension.extension:status.url">
       <path value="Extension.extension.url" />

@@ -1,127 +1,172 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValueSet xmlns="http://hl7.org/fhir">
-    <id value="3c1b87e6-422d-4ed8-8372-ae3366ab5306"/>
-    <url value="https://fhir.nhs.uk/ValueSet/DM-prescription-task-status-reason"/>
-    <version value="1.1.6"/>
-    <name value="TaskMedicationRequestStatusReason"/>
-    <status value="draft"/>
-    <description value="Task (MedicationRequest) Status Reason"/>
+<ValueSet xmlns='http://hl7.org/fhir'>
+    <id value='DM-PrescriptionTaskStatusReason' />
+    <url value='https://fhir.nhs.uk/ValueSet/DM-prescription-task-status-reason' />
+    <version value='1.2.0' />
+    <name value='DMPrescriptionTaskStatusReason' />
+    <title value='DM Prescription Task Status Reason' />
+    <status value='draft' />
+    <date value='2025-04-11' />
+    <publisher value='NHS England' />
+    <contact>
+        <name value='NHS England' />
+        <telecom>
+            <system value='email' />
+            <value value='interoperabilityteam@nhs.net' />
+            <use value='work' />
+            <rank value='1' />
+        </telecom>
+    </contact>
+    <description
+        value='A set of codes used to identify the status of a prescription or the status of an item on a prescription.' />
+    <copyright
+        value='Copyright © 2025+ HL7 UK Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7® FHIR® standard Copyright © 2011+ HL7 The HL7® FHIR® standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html.' />
     <compose>
         <include>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <version value="1.1.4"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <version value='1.1.4' />
         </include>
-				<include>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <version value="1.0.1"/>
+        <include>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <version value='1.1.0' />
         </include>
     </compose>
     <expansion>
-        <timestamp value="2021-04-13T12:00:00+00:00"/>
+        <timestamp value='2025-04-11T12:00:00+00:00' />
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-5000"/>
-            <display value="Unable to process message. [Additional Information (if any)]"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0001' />
+            <display value='Prescription/item was cancelled' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0001"/>
-            <display value="Prescription/item was cancelled"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0002' />
+            <display value='Prescription/item was not cancelled – With dispenser' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0099"/>
-            <display value="Incompatible version of Request. [Additional Information (if any)]"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0003' />
+            <display value='Prescription item was not cancelled – With dispenser active' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-5006"/>
-            <display value="Format of date passed is invalid"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0004' />
+            <display value='Prescription/item was not cancelled – Dispensed to Patient' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0010"/>
-            <display value="Prescription/item was not cancelled. Prescription has been not dispensed."/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0005' />
+            <display value='Prescription item had expired' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-5888"/>
-            <display value="Invalid message"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0006' />
+            <display value='Prescription/item had already been cancelled' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0005"/>
-            <display value="Prescription item had expired"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0007' />
+            <display value='Prescription/item cancellation requested by another prescriber' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0004"/>
-            <display value="Prescription/item was not cancelled – Dispensed to Patient"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0008' />
+            <display value='Prescription/item not found' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0003"/>
-            <display value="Prescription item was not cancelled – With dispenser active"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0009' />
+            <display value='Cancellation functionality disabled in Spine' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0002"/>
-            <display value="Prescription/item was not cancelled – With dispenser"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0010' />
+            <display
+                value='Prescription/item was not cancelled. Prescription has been not dispensed.' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0009"/>
-            <display value="Cancellation functionality disabled in Spine"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-0099' />
+            <display value='Incompatible version of Request. [Additional Information (if any)]' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0008"/>
-            <display value="Prescription/item not found"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-5000' />
+            <display value='Unable to process message. [Additional Information (if any)]' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0007"/>
-            <display value="Prescription/item cancellation requested by another prescriber"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-5006' />
+            <display value='Format of date passed is invalid' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history"/>
-            <code value="R-0006"/>
-            <display value="Prescription/item had already been cancelled"/>
-        </contains>
-				<contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0001"/>
-            <display value="To be Dispensed"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/medicationrequest-status-history' />
+            <code value='R-5888' />
+            <display value='Invalid message' />
+        </contains>     
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0000' />
+            <display value='Awaiting Release Ready' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0002"/>
-            <display value="With Dispenser"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0001' />
+            <display value='To be Dispensed' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0003"/>
-            <display value="With Dispenser - Active"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0002' />
+            <display value='With Dispenser' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0004"/>
-            <display value="Expired"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0003' />
+            <display value='With Dispenser - Active' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0005"/>
-            <display value="Cancelled"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0004' />
+            <display value='Expired' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0006"/>
-            <display value="Dispensed"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0005' />
+            <display value='Cancelled' />
         </contains>
         <contains>
-            <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status"/>
-            <code value="0007"/>
-            <display value="Not Dispensed"/>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0006' />
+            <display value='Dispensed' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0007' />
+            <display value='Not Dispensed' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0008' />
+            <display value='Claimed' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='0009' />
+            <display value='No Claimed' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='9000' />
+            <display value='Repeat Dispense Future Instance' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='9001' />
+            <display value='Future Dated Prescription' />
+        </contains>
+        <contains>
+            <system value='https://fhir.nhs.uk/CodeSystem/EPS-task-business-status' />
+            <code value='9005' />
+            <display value='Pending Cancellation' />
         </contains>
     </expansion>
-</ValueSet> 
+</ValueSet>

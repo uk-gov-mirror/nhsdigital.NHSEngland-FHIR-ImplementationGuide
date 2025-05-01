@@ -1,0 +1,206 @@
+<RequestGroup xmlns="http://hl7.org/fhir">
+  <id value="RequestGroup-MedicationsPrescription-Example" />
+  <meta>
+    <versionId value="2" />
+    <lastUpdated value="2025-01-30T15:43:00+00:00" />
+  </meta>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation">
+    <extension url="numberOfRepeatsAllowed">
+      <valueInteger value="5" />
+    </extension>
+    <extension url="numberOfRepeatsIssued">
+      <valueInteger value="2" />
+    </extension>
+  </extension>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory">
+    <extension url="status">
+      <valueCoding>
+        <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+        <code value="0003" />
+        <display value="With Dispenser - Active" />
+      </valueCoding>
+    </extension>
+  </extension>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory">
+    <extension url="status">
+      <valueCoding>
+        <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+        <code value="9005" />
+        <display value="Pending Cancellation" />
+      </valueCoding>
+    </extension>
+  </extension>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionType">
+    <valueCoding>
+      <system value="https://fhir.nhs.uk/CodeSystem/prescription-type" />
+      <code value="0101" />
+      <display value="Primary Care Prescriber - Medical Prescriber" />
+    </valueCoding>
+  </extension>
+  <identifier>
+    <system value="https://fhir.nhs.uk/Id/prescription-order-number" />
+    <value value="269CA9-A99968-4577BP" />
+  </identifier>
+  <status value="active" />
+  <intent value="reflex-order" />
+  <subject>
+    <reference value="Patient/Patient-StaceyTwitchett-Example" />
+    <identifier>
+      <system value="https://fhir.nhs.uk/Id/nhs-number" />
+      <value value="5839945242" />
+    </identifier>
+  </subject>
+  <authoredOn value="2025-01-29T12:00:00Z" />
+  <author>
+    <reference value="PractitionerRole/PractitionerRole-LucyHale-Example" />
+    <identifier>
+      <use value="official" />
+      <system value="https://fhir.hl7.org.uk/Id/gmc-number" />
+      <value value="C9999999" />
+    </identifier>
+  </author>
+  <action id="All-MedicationsID">
+    <title value="Prescription Line Items(Medications)" />
+    <action id="Medication-Number-1">
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-Prescription-Example" />
+      </resource>
+    </action>
+    <action id="Medication-Number-2">
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-RepeatPrescription-Example" />
+      </resource>
+    </action>
+    <action id="Medication-Number-3">
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-PescriptionNumber3-Example" />
+      </resource>
+    </action>
+    <action id="Medication-Number-4">
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-PescriptionNumber4-Example" />
+      </resource>
+    </action>
+  </action>
+  <action id="Prescription-StatusHistory-ID">
+    <title value="Prescription status transitions" />
+    <action id="PrescriptionStatus-MedicationNumber-1">
+      <title value="Prescription upload successful" />
+      <code>
+        <coding>
+          <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+          <code value="0001" />
+          <display value="To be Dispensed" />
+        </coding>
+      </code>
+      <timingTiming>
+        <event value="2025-01-29T12:00:00Z" />
+        <repeat>
+          <frequency value="1" />
+          <period value="20" />
+          <periodUnit value="d" />
+        </repeat>
+      </timingTiming>
+      <participant>
+        <extension
+          url="http://hl7.org/fhir/5.0/StructureDefinition/extension-RequestOrchestration.action.participant.typeReference">
+          <valueReference>
+            <identifier>
+              <system value="https://fhir.nhs.uk/Id/ods-organization-code" />
+              <value value="A83008" />
+            </identifier>
+          </valueReference>
+        </extension>
+      </participant>
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-Prescription-Example" />
+      </resource>
+    </action>
+    <action id="PrescriptionStatus-MedicationNumber-2">
+      <title value="Medication-Number-2 upload successful" />
+      <code>
+        <coding>
+          <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+          <code value="0001" />
+          <display value="To be Dispensed" />
+        </coding>
+      </code>
+      <relatedAction>
+        <actionId value="PrescriptionStatus-MedicationNumber-1" />
+        <relationship value="after-end" />
+      </relatedAction>
+      <timingTiming>
+        <event value="2025-01-29T12:00:00Z" />
+        <repeat>
+          <frequency value="1" />
+          <period value="20" />
+          <periodUnit value="d" />
+        </repeat>
+      </timingTiming>
+      <participant>
+        <extension
+          url="http://hl7.org/fhir/5.0/StructureDefinition/extension-RequestOrchestration.action.participant.typeReference">
+          <valueReference>
+            <identifier>
+              <system value="https://fhir.nhs.uk/Id/ods-organization-code" />
+              <value value="A83008" />
+            </identifier>
+          </valueReference>
+        </extension>
+      </participant>
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-RepeatPrescription-Example" />
+      </resource>
+    </action>
+    <action id="Notification-MedicationNumber-1">
+      <title value="Nominated Release Request successful" />
+      <code>
+        <coding>
+          <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+          <code value="0002" />
+          <display value="With Dispenser" />
+        </coding>
+      </code>
+      <timingDateTime value="2025-01-29T13:00:00Z" />
+      <participant>
+        <extension
+          url="http://hl7.org/fhir/5.0/StructureDefinition/extension-RequestOrchestration.action.participant.typeReference">
+          <valueReference>
+            <identifier>
+              <system value="https://fhir.nhs.uk/Id/ods-organization-code" />
+              <value value="FCG71" />
+            </identifier>
+          </valueReference>
+        </extension>
+      </participant>
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-Prescription-Example" />
+      </resource>
+    </action>
+    <action id="Notification-MedicationNumber-2">
+      <title value="Dispense notification successful" />
+      <code>
+        <coding>
+          <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+          <code value="0002" />
+          <display value="Item not dispensed" />
+        </coding>
+      </code>
+      <timingDateTime value="2025-01-30T10:00:00Z" />
+      <participant>
+        <extension
+          url="http://hl7.org/fhir/5.0/StructureDefinition/extension-RequestOrchestration.action.participant.typeReference">
+          <valueReference>
+            <identifier>
+              <system value="https://fhir.nhs.uk/Id/ods-organization-code" />
+              <value value="FCG71" />
+            </identifier>
+          </valueReference>
+        </extension>
+      </participant>
+      <resource>
+        <reference value="MedicationRequest/MedicationRequest-RepeatPrescription-Example" />
+      </resource>
+    </action>
+  </action>
+</RequestGroup>

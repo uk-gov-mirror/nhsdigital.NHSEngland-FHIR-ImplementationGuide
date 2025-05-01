@@ -1,0 +1,54 @@
+<MedicationDispense xmlns="http://hl7.org/fhir">
+ <id value="MedicationDispense-PendingCancellation-Example" />
+ <extension
+  url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionNonDispensingReason">
+  <valueCoding>
+   <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-status-reason" />
+   <code value="0001" />
+   <display value="Not required as instructed by the patient" />
+  </valueCoding>
+ </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus">
+  <valueCoding>
+   <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+   <code value="0007" />
+   <display value="Not Dispensed" />
+  </valueCoding>
+ </extension>
+ <status value="completed" />
+ <medicationCodeableConcept>
+  <coding>
+   <system value="http://snomed.info/sct" />
+   <code value="39720311000001101" />
+   <display value="Paracetamol 500mg soluble tablets" />
+  </coding>
+ </medicationCodeableConcept>
+ <subject>
+  <reference value="Patient/Patient-StaceyTwitchett-Example" />
+  <identifier>
+   <system value="https://fhir.nhs.uk/Id/nhs-number" />
+   <value value="5839945242" />
+  </identifier>
+ </subject>
+ <performer>
+  <actor>
+   <reference value="PractitionerRole/PractitionerRole-JanePittman-Example" />
+  </actor>
+ </performer>
+ <authorizingPrescription>
+  <reference value="MedicationRequest/MedicationRequest-RepeatPrescription-Example" />
+ </authorizingPrescription>
+ <type>
+  <coding>
+   <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-type" />
+   <code value="0002" />
+   <display value="Item not dispensed" />
+  </coding>
+ </type>
+ <quantity>
+  <value value="32" />
+  <unit value="dose" />
+  <system value="http://snomed.info/sct" />
+  <code value="3317411000001100" />
+ </quantity>
+</MedicationDispense>

@@ -1,0 +1,85 @@
+<MedicationRequest xmlns="http://hl7.org/fhir">
+ <id value="MedicationRequest-RepeatPrescription-Example" />
+ <meta>
+  <versionId value="2" />
+  <lastUpdated value="2025-01-30T13:28:17-05:00" />
+ </meta>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory">
+  <extension url="status">
+   <valueCoding>
+    <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
+    <code value="9005" />
+    <display value="Pending Cancellation" />
+   </valueCoding>
+  </extension>
+ </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation">
+  <extension url="dispenseStatus">
+   <valueCoding>
+    <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-type" />
+    <code value="0002" />
+    <display value="Item not dispensed" />
+   </valueCoding>
+  </extension>
+ </extension>
+ <identifier>
+  <system value="https://fhir.nhs.uk/Id/prescription-order-item-number" />
+  <value value="a54219b8-f741-4c47-b662-e4f8dfa49JHKG" />
+ </identifier>
+ <status value="active" />
+ <intent value="reflex-order" />
+ <medicationCodeableConcept>
+  <coding>
+   <system value="http://snomed.info/sct" />
+   <code value="39720311000001101" />
+   <display value="Paracetamol 500mg soluble tablets" />
+  </coding>
+ </medicationCodeableConcept>
+ <subject>
+  <reference value="Patient/Patient-StaceyTwitchett-Example" />
+  <identifier>
+   <system value="https://fhir.nhs.uk/Id/nhs-number" />
+   <value value="5839945242" />
+  </identifier>
+ </subject>
+ <groupIdentifier>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionId">
+   <valueIdentifier>
+    <system value="https://fhir.nhs.uk/Id/prescription" />
+    <value value="b2fc79f0-2793-4736-9b2d-0976c21e73a5" />
+   </valueIdentifier>
+  </extension>
+  <system value="https://fhir.nhs.uk/Id/prescription-order-number" />
+  <value value="82D996-C81010-11DB12" />
+ </groupIdentifier>
+ <courseOfTherapyType>
+  <coding>
+   <system value="http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy" />
+   <code value="acute" />
+   <display value="Short course (acute) therapy" />
+  </coding>
+ </courseOfTherapyType>
+ <dosageInstruction>
+  <text value="Take two tablets every four hours as needed" />
+ </dosageInstruction>
+ <dispenseRequest>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PerformerSiteType">
+   <valueCoding>
+    <system value="https://fhir.nhs.uk/CodeSystem/dispensing-site-preference" />
+    <code value="P1" />
+   </valueCoding>
+  </extension>
+  <quantity>
+   <value value="30" />
+   <unit value="dose" />
+   <system value="http://snomed.info/sct" />
+   <code value="3317411000001100" />
+  </quantity>
+ </dispenseRequest>
+ <substitution>
+  <allowedBoolean value="false" />
+ </substitution>
+ <eventHistory>
+  <reference value="Provenance/Provenace-RepeatPrescription-Example" />
+ </eventHistory>
+</MedicationRequest>

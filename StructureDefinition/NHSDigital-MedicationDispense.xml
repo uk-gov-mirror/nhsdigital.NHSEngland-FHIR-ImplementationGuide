@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="fd471b8d-3b37-46a3-af00-568de477864a" />
+  <id value="NHSDigital-MedicationDispense" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationDispense" />
+  <version value="1.0.2" />
   <name value="NHSDigitalMedicationDispense" />
+  <title value="NHS Digital MedicationDispense" />
   <status value="draft" />
-  <version value="1.0.1" />
-  <date value="2024-08-14T13:51:00+00:00" />
+  <date value="2025-04-03T13:51:00+00:00" />
+  <publisher value="NHS England" />
+  <contact>
+    <name value="NHS England" />
+    <telecom>
+      <system value="email" />
+      <value value="interoperabilityteam@nhs.net" />
+      <use value="work" />
+      <rank value="1" />
+    </telecom>
+  </contact>
+  <description value="This profile defines the NHS England constraints and extensions on the International FHIR resource [MedicationDispense](https://hl7.org/fhir/R4/medicationdispense.html)." />
+  <purpose value="This profile is used to facilitate the management of the dispense lifecyle processes of a prescription." />
+  <copyright value="Copyright &amp;#169; 2025+ NHS England Licensed under the Apache License, Version 2.0 (the \&amp;quot;License\&amp;quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \&amp;quot;AS IS\&amp;quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7&amp;#174; FHIR&amp;#174; standard Copyright &amp;#169; 2011+ HL7 The HL7&amp;#174; FHIR&amp;#174; standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html." />
   <fhirVersion value="4.0.1" />
   <kind value="resource" />
   <abstract value="false" />
@@ -13,36 +27,11 @@
   <baseDefinition value="https://fhir.hl7.org.uk/StructureDefinition/UKCore-MedicationDispense" />
   <derivation value="constraint" />
   <differential>
-    <element id="MedicationDispense.extension">
-      <path value="MedicationDispense.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
-      <min value="1" />
-    </element>
-    <element id="MedicationDispense.extension:prescriptionStatus">
-      <path value="MedicationDispense.extension" />
-      <sliceName value="prescriptionStatus" />
-      <short value="This is the overall status of the `prescription-order`" />
-      <definition value="This is the overall status of the `prescription-order`, it is not the status of the individual prescription item. This is a code from {{pagelink:DM-Task-Status-Reason-duplicate-2}}, all prescription status reasons in a `dispense-notification` FHIR Message Bundle must be the same.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/CodeSystem/EPS-task-business-status&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0003&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;With Dispenser - Active&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;]&#xD;&#xA;```" />
-      <min value="1" />
-      <max value="1" />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus" />
-      </type>
-      <mustSupport value="true" />
-    </element>
     <element id="MedicationDispense.extension:prescriptionNonDispensingReason">
       <path value="MedicationDispense.extension" />
       <sliceName value="prescriptionNonDispensingReason" />
       <short value="This is the non dispensing reason for the overall prescription" />
       <definition value="This is the reason a complete prescription was not dispensed, it is not the status of the individual line items, which is contained in MedicationDispense.statusReason.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionNonDispensingReason&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/CodeSystem/medicationdispense-status-reason&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0002&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;Clinically unsuitable&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;]&#xD;&#xA;```" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -50,12 +39,21 @@
       </type>
       <mustSupport value="true" />
     </element>
+    <element id="MedicationDispense.extension:prescriptionStatus">
+      <path value="MedicationDispense.extension" />
+      <sliceName value="prescriptionStatus" />
+      <definition value="This is the overall status of the prescription-order, it is not the status of the individual prescription item. This is a code from {{pagelink:DM-Task-Status-Reason-duplicate-2}}, all prescription status reasons in a dispense-notification FHIR Message Bundle must be the same.&#xD;&#xA;```json&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/CodeSystem/EPS-task-business-status&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0003&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;With Dispenser - Active&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;]&#xD;&#xA;````" />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus" />
+      </type>
+      <isModifier value="false" />
+    </element>
     <element id="MedicationDispense.extension:repeatInformation">
       <path value="MedicationDispense.extension" />
       <sliceName value="repeatInformation" />
       <short value="Repeat Prescribing and Dispensing" />
       <definition value="The extension is mandatory for `continuous` and `continuous-repeat-dispensing`. The following elements **MUST** be populated &#xD;&#xA;&#xD;&#xA;- numberofRepeatsAllowed &#xD;&#xA;- numberOfRepeatsIssued &#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation&quot;,&#xD;&#xA;        &quot;extension&quot;: [&#xD;&#xA;            {&#xD;&#xA;                &quot;url&quot; : &quot;numberOfRepeatsAllowed&quot;,&#xD;&#xA;                &quot;valueInteger&quot; : 3&#xD;&#xA;            },&#xD;&#xA;            {&#xD;&#xA;                &quot;url&quot; : &quot;numberOfRepeatsIssued&quot;,&#xD;&#xA;                &quot;valueInteger&quot; : 2&#xD;&#xA;            }&#xD;&#xA;        ]&#xD;&#xA;    }&#xD;&#xA;]&#xD;&#xA;```" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -68,7 +66,6 @@
       <sliceName value="supplyHeaderIdentifier" />
       <short value="Identifier for the SupplyHeader" />
       <definition value="Identifier of the SupplyHeader (v3) object. The prescription in the context of a Dispense Notification or Claim. Mandatory for EPS interactions." />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -225,7 +222,6 @@
         <code value="Reference" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Reference" />
         <targetProfile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-PractitionerRole-SDS" />
-        <aggregation value="contained" />
       </type>
       <constraint>
         <key value="performer" />
@@ -305,21 +301,9 @@
       <min value="1" />
       <mustSupport value="true" />
     </element>
-    <element id="MedicationDispense.quantity.extension">
-      <path value="MedicationDispense.quantity.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
-      <min value="0" />
-    </element>
     <element id="MedicationDispense.quantity.extension:runningTotal">
       <path value="MedicationDispense.quantity.extension" />
       <sliceName value="runningTotal" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />

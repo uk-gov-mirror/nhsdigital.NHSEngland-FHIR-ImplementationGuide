@@ -1,11 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ValueSet xmlns="http://hl7.org/fhir">
-    <id value="0b216e45-9917-4f68-b680-3589c676825f"/>
+    <id value="England-DM-MedicationDispenseStatus" />
     <url value="https://fhir.nhs.uk/ValueSet/DM-medicationdispense-type"/>
-    <version value="1.0.0"/>
-    <name value="MedicationDispenseType"/>
-    <status value="draft"/>
-    <description value="MedicationDispense Type."/>
+    <version value="1.0.1"/>
+    <name value="EnglandDMMedicationDispenseStatus" />
+    <title value="England DM Medication Dispense Status" />
+    <status value='draft' />
+    <date value='2025-04-11' />
+    <publisher value='NHS England' />
+    <contact>
+        <name value='NHS England' />
+        <telecom>
+            <system value='email' />
+            <value value='interoperabilityteam@nhs.net' />
+            <use value='work' />
+            <rank value='1' />
+        </telecom>
+    </contact>
+    <description
+        value="A set of codes used to record the lifecyle management (status) of a prescription." />
     <compose>
         <include>
             <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-type"/>
