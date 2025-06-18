@@ -1,12 +1,12 @@
 <CodeSystem xmlns="http://hl7.org/fhir">
   <id value="prescription-charge-exemption" />
   <url value="https://fhir.nhs.uk/CodeSystem/prescription-charge-exemption" />
-  <version value="1.1.0" />
+  <version value="2.0.0" />
   <name value="PrescriptionChargeExemption" />
   <title value="Prescription Charge Exemption" />
   <status value="draft" />
   <experimental value="true" />
-  <date value="2025-06-17" />
+  <date value="2025-06-18" />
   <publisher value='NHS England' />
   <contact>
     <name value='NHS England' />
@@ -17,29 +17,28 @@
       <rank value='1' />
     </telecom>
   </contact>
-  <description
-    value="A CodeSystem used to indicate the reason for prescription excemption charge. Taken from HL7v3 UK Cancellation Reason" />
+  <description value="A CodeSystem used to indicate the reason for prescription excemption charge. Taken from HL7v3 UK Cancellation Reason" />
   <copyright value='Copyright © 2025+ HL7 UK Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7® FHIR® standard Copyright © 2011+ HL7 The HL7® FHIR® standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html.' />
   <caseSensitive value="true" />
   <content value="complete" />
   <concept>
-    <code value="0000"></code>
+    <code value="0000" />
     <display value="Patient has paid appropriate charges at old rate" />
   </concept>
   <concept>
-    <code value="0001"></code>
+    <code value="0001" />
     <display value="Patient has paid appropriate charges" />
   </concept>
   <concept>
-    <code value="0002"></code>
+    <code value="0002" />
     <display value="Is 60 years of age or over or is under 16 years of age" />
   </concept>
   <concept>
-    <code value="0003"></code>
+    <code value="0003" />
     <display value="16, 17 or 18 and in full-time education" />
   </concept>
   <concept>
-    <code value="0004"></code>
+    <code value="0004" />
     <display value="is 60 years of age or over" />
     <property>
       <code value="deprecated" />
@@ -47,166 +46,174 @@
     </property>
   </concept>
   <concept>
-    <code value="0005"></code>
+    <code value="0005" />
     <display value="Maternity exemption certificate" />
   </concept>
   <concept>
-    <code value="0006"></code>
+    <code value="0006" />
     <display value="Medical exemption certificate" />
   </concept>
   <concept>
-    <code value="0007"></code>
+    <code value="0007" />
     <display value="Prescription prepayment certificate" />
   </concept>
   <concept>
-    <code value="0008"></code>
+    <code value="0008" />
     <display value="Prescription exemption certificate issued by Ministry of Defence" />
   </concept>
   <concept>
-    <code value="0009"></code>
+    <code value="0009" />
     <display value="HC2 (full help) certificate" />
   </concept>
   <concept>
-    <code value="0010"></code>
+    <code value="0010" />
     <display value="Was prescribed free-of-charge contraceptives" />
   </concept>
   <concept>
-    <code value="0011"></code>
+    <code value="0011" />
     <display value="Income support or Income-related Employment and Support Allowance" />
   </concept>
   <concept>
-    <code value="0012"></code>
+    <code value="0012" />
     <display value="Income based Job Seeker's Allowance" />
   </concept>
   <concept>
-    <code value="0013"></code>
+    <code value="0013" />
     <display value="Tax credit exemption certificate" />
   </concept>
   <concept>
-    <code value="0014"></code>
+    <code value="0014" />
     <display value="Pension Credit Guarantee Credit (including partners)" />
   </concept>
   <concept>
-    <code value="0015"></code>
+    <code value="0015" />
     <display
       value="Was prescribed free-of-charge HMP/prisoners/persons detained in other secure accommodation medication" />
   </concept>
   <concept>
-    <code value="0016"></code>
+    <code value="0016" />
     <display value="Universal Credit and meets the criteria" />
   </concept>
   <concept>
-    <code value="0017"></code>
+    <code value="0017" />
     <display value="Was prescribed free-of-charge STI sexual health medication" />
   </concept>
   <concept>
-    <code value="0018"></code>
+    <code value="0018" />
     <display value="Was prescribed free-of-charge mental health medication" />
   </concept>
   <concept>
-    <code value="0019"></code>
+    <code value="0019" />
     <display value="Was prescribed free-of-charge TB medication" />
   </concept>
   <concept>
-    <code value="0020"></code>
+    <code value="0020" />
     <display value="HRT only Prescription prepayment certificate" />
   </concept>
   <concept>
-    <code value="1001"></code>
+    <code value="1001" />
     <display value="Welsh Prescription Welsh Dispenser – No Charge (Wales Only)" />
   </concept>
   <concept>
-    <code value="1002"></code>
+    <code value="1002" />
     <display value="Welsh Entitlement Card (Wales Only)" />
   </concept>
   <concept>
+    <code value="2000" />
+    <display value="Patient has paid appropriate charges at old rate (Isle of Man only)" />
+  </concept>
+  <concept>
     <code value="2001" />
-    <display value="Is under 16 years (Isle of Man only)" />
+    <display value="Patient has paid appropriate charges (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2002" />
-    <display value="Is a full-time student under 19 years (Isle of Man only)" />
+    <display value="Is under 16  years (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2003" />
-    <display value="is of state-retirement age (Isle of Man only)" />
+    <display value="Is a full-time student under 19 years (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2004" />
-    <display
-      value="Is a person in receipt of Income Support (or their dependent) (Isle of Man only)" />
+    <display value="is of state-retirement age (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2005" />
     <display
-      value="In receipt of incapacity benefit for a period in excess of 6 months (Isle of Man only)" />
+      value="Is a person in receipt of Income Support (or their dependent) (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2006" />
-    <display value="In receipt of Employed Persons Allowance (Isle of Man only)" />
+    <display
+      value="In receipt of incapacity benefit for a period in excess of 6 months (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2007" />
-    <display value="In receipt of Income Based Job Seeker's Allowance (Isle of Man only)" />
+    <display value="In receipt of Employed Persons Allowance (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2008" />
-    <display value="Is in possession of a pre-payment certificate (Isle of Man only)" />
+    <display value="In receipt of Income Based Job Seeker's Allowance (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2009" />
-    <display value="Is in possession of a medical exemption certificate (Isle of Man only)" />
+    <display value="Is in possession of a pre-payment certificate (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2010" />
-    <display value="Is a War Service disablement pensioner (Isle of Man only)" />
+    <display value="Is in possession of a medical exemption certificate (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2011" />
-    <display value="Is a registered blind person (Isle of Man only)" />
+    <display value="Is a War Service disablement pensioner (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2012" />
-    <display value="Is pregnant (Isle of Man only)" />
+    <display value="Is a registered blind person (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2013" />
-    <display value="Has given birth within the last 12 months (Isle of Man only)" />
+    <display value="Is pregnant (Isle of Man only)" />
   </concept>
   <concept>
     <code value="2014" />
+    <display value="Has given birth within the last 12 months (Isle of Man only)" />
+  </concept>
+  <concept>
+    <code value="2015" />
     <display value="Was prescribed a free of charge contraception only (Isle of Man only)" />
   </concept>
   <concept>
-    <code value="9180"></code>
+    <code value="9180" />
     <display value="Real-time exemption checking" />
   </concept>
   <concept>
-    <code value="9181"></code>
+    <code value="9181" />
     <display value="Maternity exemption certificate" />
   </concept>
   <concept>
-    <code value="9182"></code>
+    <code value="9182" />
     <display value="Medical exemption certificate" />
   </concept>
   <concept>
-    <code value="9183"></code>
+    <code value="9183" />
     <display value="Tax credit exemption certificate" />
   </concept>
   <concept>
-    <code value="9184"></code>
+    <code value="9184" />
     <display value="Is named on a current HC2 charges certificate" />
   </concept>
   <concept>
-    <code value="9185"></code>
+    <code value="9185" />
     <display value="Prescription prepayment certificate" />
   </concept>
   <concept>
-    <code value="9186"></code>
+    <code value="9186" />
     <display value="HRT Only PPC" />
   </concept>
   <concept>
-    <code value="9200"></code>
+    <code value="9200" />
     <display value="All DWP" />
   </concept>
 </CodeSystem>
