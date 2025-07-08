@@ -1,7 +1,7 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="Extension-England-LocationExtension" />
   <url value="https://fhir.nhs.uk/England/StructureDefinition/Extension-England-LocationExtension" />
-  <version value="1.0.0" />
+  <version value="0.1.0" />
   <name value="ExtensionEnglandLocationExtension" />
   <title value="Extension England Location Extension" />
   <status value="draft" />
