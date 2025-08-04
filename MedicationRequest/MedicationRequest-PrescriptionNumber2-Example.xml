@@ -1,17 +1,11 @@
 <MedicationRequest xmlns="http://hl7.org/fhir">
- <id value="MedicationRequest-RepeatPrescription-Example" />
+ <id value="MedicationRequest-PrescriptionNumber2-Example" />
  <meta>
   <versionId value="2" />
   <lastUpdated value="2025-01-30T13:28:17-05:00" />
  </meta>
- <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory">
-  <extension url="status">
-   <valueCoding>
-    <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
-    <code value="9005" />
-    <display value="Pending Cancellation" />
-   </valueCoding>
-  </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-PendingCancellation">
+  <valueBoolean value="true" />
  </extension>
  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation">
   <extension url="dispenseStatus">
@@ -60,7 +54,7 @@
   </coding>
  </courseOfTherapyType>
  <dosageInstruction>
-  <text value="Take two tablets every four hours as needed" />
+  <text value="Take one tablet  every four hours as needed." />
  </dosageInstruction>
  <dispenseRequest>
   <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PerformerSiteType">
@@ -70,7 +64,7 @@
    </valueCoding>
   </extension>
   <quantity>
-   <value value="30" />
+   <value value="32" />
    <unit value="dose" />
    <system value="http://snomed.info/sct" />
    <code value="3317411000001100" />
@@ -79,7 +73,4 @@
  <substitution>
   <allowedBoolean value="false" />
  </substitution>
- <eventHistory>
-  <reference value="Provenance/Provenace-RepeatPrescription-Example" />
- </eventHistory>
 </MedicationRequest>

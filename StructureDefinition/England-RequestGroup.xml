@@ -27,6 +27,25 @@
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/RequestGroup" />
   <derivation value="constraint" />
   <differential>
+    <element id="RequestGroup.extension:NHSBSAprescriptionType">
+      <path value="RequestGroup.extension" />
+      <sliceName value="NHSBSAprescriptionType" />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionType" />
+      </type>
+      <isModifier value="false" />
+    </element>
+    <element id="RequestGroup.extension:prescriptionPendingCancellation">
+      <path value="RequestGroup.extension" />
+      <sliceName value="prescriptionPendingCancellation" />
+      <short value="An extension use to record if a prescription or any of its line items is pending cancellation." />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-PendingCancellation" />
+      </type>
+      <isModifier value="false" />
+    </element>
     <element id="RequestGroup.extension:prescriptionStatusHistory">
       <path value="RequestGroup.extension" />
       <sliceName value="prescriptionStatusHistory" />
@@ -44,15 +63,6 @@
       <type>
         <code value="Extension" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation" />
-      </type>
-      <isModifier value="false" />
-    </element>
-    <element id="RequestGroup.extension:NHSBSAprescriptionType">
-      <path value="RequestGroup.extension" />
-      <sliceName value="NHSBSAprescriptionType" />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionType" />
       </type>
       <isModifier value="false" />
     </element>

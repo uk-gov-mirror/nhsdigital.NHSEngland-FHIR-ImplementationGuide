@@ -1,13 +1,7 @@
 <MedicationRequest xmlns="http://hl7.org/fhir">
  <id value="MedicationRequest-Prescription-Example" />
- <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory">
-  <extension url="status">
-   <valueCoding>
-    <system value="https://fhir.nhs.uk/CodeSystem/EPS-task-business-status" />
-    <code value="9005" />
-    <display value="Pending Cancellation" />
-   </valueCoding>
-  </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-PendingCancellation">
+  <valueBoolean value="false" />
  </extension>
  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation">
   <extension url="dispenseStatus">
@@ -63,7 +57,7 @@
   </coding>
  </courseOfTherapyType>
  <dosageInstruction>
-  <text value="Take one capsule three times a day" />
+  <text value="Take two tablets three times a day." />
  </dosageInstruction>
  <dispenseRequest>
   <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PerformerSiteType">

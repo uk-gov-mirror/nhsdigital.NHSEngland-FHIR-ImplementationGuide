@@ -4,8 +4,8 @@
   url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionNonDispensingReason">
   <valueCoding>
    <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-status-reason" />
-   <code value="0001" />
-   <display value="Not required as instructed by the patient" />
+   <code value="0002" />
+   <display value="Clinically unsuitable" />
   </valueCoding>
  </extension>
  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus">
@@ -36,7 +36,7 @@
   </actor>
  </performer>
  <authorizingPrescription>
-  <reference value="MedicationRequest/MedicationRequest-RepeatPrescription-Example" />
+  <reference value="MedicationRequest/MedicationRequest-PrescriptionNumber2-Example" />
  </authorizingPrescription>
  <type>
   <coding>
