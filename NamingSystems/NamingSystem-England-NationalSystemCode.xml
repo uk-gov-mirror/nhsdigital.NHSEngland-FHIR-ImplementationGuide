@@ -1,0 +1,29 @@
+<NamingSystem xmlns='http://hl7.org/fhir'>
+  <id value='England-NationalSystemCode'/>
+  <name value='England National System Code'/>
+  <status value='draft'/>
+  <kind value='identifier'/>
+  <date value='2025-07-03'/>
+  <publisher value='NHS England'/>
+  <contact>
+    <name value='NHS England'/>
+    <telecom>
+      <system value='email'/>
+      <value value='interoperabilityteam@nhs.net'/>
+      <use value='work'/>
+      <rank value='1'/>
+    </telecom>
+  </contact>
+  <description value='This NamingSystem defines identifier systems used for identifying Systems used for national services within the NHS in England.'/>
+  <uniqueId>
+    <type value='uri'/>
+    <value value='https://fhir.nhs.uk/Id/national-system-code'/>
+    <preferred value='true'/>
+  </uniqueId>
+  <uniqueId>
+    <type value='oid'/>
+    <value value='2.16.840.1.113883.2.1.3.2.4.17.174'/>
+    <preferred value='false'/>
+    <comment value='Examples of national systems here includes Demographic Spine Application and NHS Strategic Tracing Service ' />
+  </uniqueId>
+</NamingSystem>
