@@ -5,11 +5,11 @@
         <system value="https://tools.ietf.org/html/rfc4122" />
         <value value="c81b88dc-760e-4b1e-9cdb-c5f853630664" />
     </identifier>
-    <version value="1.0.1" />
+    <version value="1.1.0" />
     <name value="NHSDigitalPrescriptionOrderResponse" />
     <title value="Pharmacy/Treatment Order Response" />
     <status value="retired" />
-    <date value="2022-03-01" />
+    <date value="2025-10-14" />
     <description value="response to a prescription-order-update message"/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
@@ -19,8 +19,8 @@
     <category value="notification" />
     <focus>
         <code value="MedicationRequest" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest-Outcome" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
         <min value="1" />
-        <max value="4" />
+        <max value="1" />
     </focus>
 </MessageDefinition>
