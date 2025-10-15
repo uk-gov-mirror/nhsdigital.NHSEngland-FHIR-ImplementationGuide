@@ -2,11 +2,11 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="NHSDigital-MedicationDispense" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationDispense" />
-  <version value="1.0.2" />
+  <version value="1.1.0" />
   <name value="NHSDigitalMedicationDispense" />
   <title value="NHS Digital MedicationDispense" />
   <status value="draft" />
-  <date value="2025-04-03T13:51:00+00:00" />
+  <date value="2025-10-15T15:47:00+00:00" />
   <publisher value="NHS England" />
   <contact>
     <name value="NHS England" />
@@ -61,18 +61,6 @@
       </type>
       <mustSupport value="true" />
     </element>
-    <element id="MedicationDispense.extension:supplyHeaderIdentifier">
-      <path value="MedicationDispense.extension" />
-      <sliceName value="supplyHeaderIdentifier" />
-      <short value="Identifier for the SupplyHeader" />
-      <definition value="Identifier of the SupplyHeader (v3) object. The prescription in the context of a Dispense Notification or Claim. Mandatory for EPS interactions." />
-      <max value="1" />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-SupplyHeaderIdentifier" />
-      </type>
-      <mustSupport value="true" />
-    </element>
     <element id="MedicationDispense.identifier">
       <path value="MedicationDispense.identifier" />
       <definition value="Each MedicationDispense **MUST** be identified by an Universal Unique Identifiers (UUIDs) with a system of `https://fhir.nhs.uk/Id/prescription-dispense-item-number`&#xD;&#xA;&#xD;&#xA;UUID example (for illustration purposes only);&#xD;&#xA;&#xD;&#xA;**4509B70D-D8B8-EA03-1105-64557CB54A29**&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA; &quot;identifier&quot;:  [&#xD;&#xA;    {&#xD;&#xA;        &quot;system&quot;: &quot;https://fhir.nhs.uk/Id/prescription-dispense-item-number&quot;,&#xD;&#xA;        &quot;value&quot;: &quot;4509B70D-D8B8-EA03-1105-64557CB54A29&quot;&#xD;&#xA;    }&#xD;&#xA;]&#xD;&#xA;```" />
@@ -117,6 +105,10 @@
       <path value="MedicationDispense.statusReason[x].coding.code" />
       <min value="1" />
     </element>
+    <element id="MedicationDispense.statusReason[x].coding.display">
+      <path value="MedicationDispense.statusReason[x].coding.display" />
+      <min value="1" />
+    </element>
     <element id="MedicationDispense.statusReason[x].coding:notDispensedStatusReason">
       <path value="MedicationDispense.statusReason[x].coding" />
       <sliceName value="notDispensedStatusReason" />
@@ -129,19 +121,6 @@
     <element id="MedicationDispense.statusReason[x].coding:notDispensedStatusReason.system">
       <path value="MedicationDispense.statusReason[x].coding.system" />
       <fixedUri value="https://fhir.nhs.uk/CodeSystem/medicationdispense-status-reason" />
-    </element>
-    <element id="MedicationDispense.statusReason[x].coding:amendmentStatusReason">
-      <path value="MedicationDispense.statusReason[x].coding" />
-      <sliceName value="amendmentStatusReason" />
-      <mustSupport value="true" />
-      <binding>
-        <strength value="required" />
-        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-task-reason-code" />
-      </binding>
-    </element>
-    <element id="MedicationDispense.statusReason[x].coding:amendmentStatusReason.system">
-      <path value="MedicationDispense.statusReason[x].coding.system" />
-      <fixedUri value="https://fhir.nhs.uk/CodeSystem/EPS-task-dispense-withdraw-reason" />
     </element>
     <element id="MedicationDispense.category.coding.system">
       <path value="MedicationDispense.category.coding.system" />
@@ -327,12 +306,12 @@
     <element id="MedicationDispense.daysSupply">
       <path value="MedicationDispense.daysSupply" />
       <definition value="The amount of medication expressed as a timing amount.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;daysSupply&quot;: {&#xD;&#xA;    &quot;value&quot;: 7,&#xD;&#xA;    &quot;unit&quot;: &quot;Day&quot;,&#xD;&#xA;    &quot;system&quot;: &quot;http://unitsofmeasure.org&quot;,&#xD;&#xA;    &quot;code&quot;: &quot;d&quot;&#xD;&#xA;}&#xD;&#xA;```" />
-      <mustSupport value="true" />
+      <mustSupport value="false" />
     </element>
     <element id="MedicationDispense.whenPrepared">
       <path value="MedicationDispense.whenPrepared" />
       <definition value="The time when the dispensed product was packaged and reviewed.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&quot;whenPrepared&quot;: &quot;2004-09-16T16:30:00+00:00&quot;&#xD;&#xA;```" />
-      <mustSupport value="true" />
+      <mustSupport value="false" />
     </element>
     <element id="MedicationDispense.whenHandedOver">
       <path value="MedicationDispense.whenHandedOver" />
