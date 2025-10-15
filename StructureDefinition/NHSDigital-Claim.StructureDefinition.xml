@@ -2,8 +2,10 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="c7a6e6f2-4e97-48b9-9ec2-bd4f220e8a5d" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Claim" />
+  <version value="1.1.0" />
   <name value="NHSDigitalClaim" />
   <status value="draft" />
+  <date value="2025-10-15T15:51:00+00:00" />
   <fhirVersion value="4.0.1" />
   <mapping>
     <identity value="workflow" />
