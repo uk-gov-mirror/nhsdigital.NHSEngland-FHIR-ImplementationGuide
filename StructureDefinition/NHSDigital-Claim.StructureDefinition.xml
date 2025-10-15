@@ -26,23 +26,11 @@
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Claim" />
   <derivation value="constraint" />
   <differential>
-    <element id="Claim.extension">
-      <path value="Claim.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
-      <min value="0" />
-    </element>
     <element id="Claim.extension:replacementOf">
       <path value="Claim.extension" />
       <sliceName value="replacementOf" />
       <short value="Used to reference a previous Claim" />
       <definition value="Used for replacement Claims, this should reference the Claim.identifier of the Claim being replaced.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;  &quot;extension&quot;:  [&#xD;&#xA;        {&#xD;&#xA;            &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-replacementOf&quot;,&#xD;&#xA;            &quot;valueIdentifier&quot;: {&#xD;&#xA;                &quot;value&quot;: &quot;46055273-3001-41bd-86a0-f8dba7f2161a&quot;&#xD;&#xA;            }&#xD;&#xA;        }&#xD;&#xA;    ],&#xD;&#xA;&#xD;&#xA;```" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -55,7 +43,6 @@
       <sliceName value="agent" />
       <short value="Provenance of the resource" />
       <definition value="The person submitting/authoring the Claim&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;   &quot;extension&quot;:  [&#xD;&#xA;        {&#xD;&#xA;            &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-Provenance-agent&quot;,&#xD;&#xA;            &quot;valueReference&quot;: {&#xD;&#xA;                &quot;identifier&quot;: {&#xD;&#xA;                    &quot;system&quot;: &quot;https://fhir.nhs.uk/Id/sds-role-profile-id&quot;,&#xD;&#xA;                    &quot;value&quot;: &quot;884562163557&quot;&#xD;&#xA;                },&#xD;&#xA;                &quot;display&quot;: &quot;dummy full name&quot;&#xD;&#xA;            }&#xD;&#xA;        }&#xD;&#xA;    ],&#xD;&#xA;```" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -68,7 +55,6 @@
       <sliceName value="supplyHeaderIdentifier" />
       <short value="Identifier for the SupplyHeader" />
       <definition value="Identifier of the SupplyHeader (v3) object. The prescription in the context of a Dispense Notification or Claim. Mandatory for EPS interactions." />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -202,13 +188,6 @@
     </element>
     <element id="Claim.prescription.extension">
       <path value="Claim.prescription.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="1" />
     </element>
     <element id="Claim.prescription.extension:groupIdentifier">
@@ -220,6 +199,10 @@
         <code value="Extension" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-GroupIdentifier" />
       </type>
+    </element>
+    <element id="Claim.prescription.extension:groupIdentifier.extension">
+      <path value="Claim.prescription.extension.extension" />
+      <min value="2" />
     </element>
     <element id="Claim.prescription.reference">
       <path value="Claim.prescription.reference" />
@@ -240,13 +223,6 @@
     </element>
     <element id="Claim.originalPrescription.extension">
       <path value="Claim.originalPrescription.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="1" />
     </element>
     <element id="Claim.originalPrescription.extension:groupIdentifier">
@@ -258,6 +234,10 @@
         <code value="Extension" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-GroupIdentifier" />
       </type>
+    </element>
+    <element id="Claim.originalPrescription.extension:groupIdentifier.extension">
+      <path value="Claim.originalPrescription.extension.extension" />
+      <min value="2" />
     </element>
     <element id="Claim.originalPrescription.identifier.system">
       <path value="Claim.originalPrescription.identifier.system" />
@@ -334,19 +314,12 @@
     </element>
     <element id="Claim.item.extension">
       <path value="Claim.item.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="1" />
     </element>
     <element id="Claim.item.extension:prescriptionStatus">
       <path value="Claim.item.extension" />
       <sliceName value="prescriptionStatus" />
-      <definition value="This will generally match the value of the last `dispense-notification` message.&#xD;&#xA;&#xD;&#xA;This should match the `status` of the associated [NHSDigital-Task](https://simplifier.net/resolve?target=simplifier&amp;scope=uk.nhsdigital.r4&amp;canonical=https://fhir.nhs.uk/StructureDefinition/NHSDigital-Task)&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/CodeSystem/EPS-task-business-status&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0006&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;Dispensed&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;] &#xD;&#xA; ```" />
+      <definition value="This will generally match the value of the last `dispense-notification` message.&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatus&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/CodeSystem/EPS-task-business-status&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0006&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;Dispensed&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;] &#xD;&#xA; ```" />
       <min value="1" />
       <max value="1" />
       <type>
@@ -359,14 +332,29 @@
       <path value="Claim.item.extension" />
       <sliceName value="prescriptionStatusReason" />
       <short value="Prescription Status Reason" />
-      <definition value="Mandatory if the medication was not dispensed. &#xD;&#xA;This should match the `statusReason` of the associated [NHSDigital-Task](https://simplifier.net/resolve?target=simplifier&amp;scope=uk.nhsdigital.r4&amp;canonical=https://fhir.nhs.uk/StructureDefinition/NHSDigital-Task)&#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/ValueSet/DM-medicationdispense-status-reason&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0001&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;Not required as instructed by the patient&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;],&#xD;&#xA;&#xD;&#xA;```" />
-      <min value="0" />
+      <definition value="Mandatory if the medication was not dispensed. &#xD;&#xA;&#xD;&#xA;```json&#xD;&#xA;&#xD;&#xA;&quot;extension&quot;: [&#xD;&#xA;    {&#xD;&#xA;        &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason&quot;,&#xD;&#xA;        &quot;valueCoding&quot;: {&#xD;&#xA;            &quot;system&quot;: &quot;https://fhir.nhs.uk/ValueSet/DM-medicationdispense-status-reason&quot;,&#xD;&#xA;            &quot;code&quot;: &quot;0001&quot;,&#xD;&#xA;            &quot;display&quot;: &quot;Not required as instructed by the patient&quot;&#xD;&#xA;        }&#xD;&#xA;    }&#xD;&#xA;],&#xD;&#xA;&#xD;&#xA;```" />
       <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason" />
       </type>
       <mustSupport value="true" />
+    </element>
+    <element id="Claim.item.extension:prescriptionStatusReason.value[x]">
+      <path value="Claim.item.extension.value[x]" />
+      <binding>
+        <strength value="required" />
+        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-MedicationDispense-Status-Reason" />
+      </binding>
+    </element>
+    <element id="Claim.item.extension:repeatInformation">
+      <path value="Claim.item.extension" />
+      <sliceName value="repeatInformation" />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation" />
+      </type>
+      <isModifier value="false" />
     </element>
     <element id="Claim.item.sequence">
       <path value="Claim.item.sequence" />
@@ -474,13 +462,6 @@
     </element>
     <element id="Claim.item.detail.extension">
       <path value="Claim.item.detail.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="2" />
     </element>
     <element id="Claim.item.detail.extension:medicationRequest">
@@ -510,24 +491,11 @@
     <element id="Claim.item.detail.extension:repeatInformation">
       <path value="Claim.item.detail.extension" />
       <sliceName value="repeatInformation" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation" />
       </type>
-    </element>
-    <element id="Claim.item.detail.extension:taskBusinessStatusReason">
-      <path value="Claim.item.detail.extension" />
-      <sliceName value="taskBusinessStatusReason" />
-      <definition value="To capture non-dispensing reason within a Claim at the line-item level" />
-      <min value="0" />
-      <max value="1" />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason" />
-      </type>
-      <isModifier value="false" />
     </element>
     <element id="Claim.item.detail.sequence">
       <path value="Claim.item.detail.sequence" />
@@ -625,21 +593,9 @@
       <definition value="subDetail is only present if the medication has been dispensed." />
       <mustSupport value="true" />
     </element>
-    <element id="Claim.item.detail.subDetail.extension">
-      <path value="Claim.item.detail.subDetail.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
-      <min value="0" />
-    </element>
     <element id="Claim.item.detail.subDetail.extension:medicationDispense">
       <path value="Claim.item.detail.subDetail.extension" />
       <sliceName value="medicationDispense" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -649,7 +605,6 @@
     <element id="Claim.item.detail.subDetail.extension:repeatInformation">
       <path value="Claim.item.detail.subDetail.extension" />
       <sliceName value="repeatInformation" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
@@ -677,21 +632,9 @@
       <min value="1" />
       <mustSupport value="true" />
     </element>
-    <element id="Claim.item.detail.subDetail.quantity.extension">
-      <path value="Claim.item.detail.subDetail.quantity.extension" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="url" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
-      <min value="0" />
-    </element>
     <element id="Claim.item.detail.subDetail.quantity.extension:runningTotal">
       <path value="Claim.item.detail.subDetail.quantity.extension" />
       <sliceName value="runningTotal" />
-      <min value="0" />
       <max value="1" />
       <type>
         <code value="Extension" />
