@@ -2,11 +2,11 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="NHSDigital-MedicationRequest" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
-  <version value="1.0.2" />
+  <version value="1.1.0" />
   <name value="NHSDigitalMedicationRequest" />
   <title value="NHS Digital MedicationRequest" />
   <status value="draft" />
-  <date value="2025-04-03T13:51:00+00:00" />
+  <date value="2025-10-15T15:46:00+00:00" />
   <publisher value="NHS England" />
   <contact>
     <name value="NHS England" />
