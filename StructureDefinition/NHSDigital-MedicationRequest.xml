@@ -2,11 +2,11 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="NHSDigital-MedicationRequest" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
-  <version value="1.0.2" />
+  <version value="1.1.0" />
   <name value="NHSDigitalMedicationRequest" />
   <title value="NHS Digital MedicationRequest" />
   <status value="draft" />
-  <date value="2025-04-03T13:51:00+00:00" />
+  <date value="2025-10-15T15:46:00+00:00" />
   <publisher value="NHS England" />
   <contact>
     <name value="NHS England" />
@@ -132,17 +132,6 @@
       </type>
       <mustSupport value="true" />
     </element>
-    <element id="MedicationRequest.extension:prescriptionTaskStatusReason">
-      <path value="MedicationRequest.extension" />
-      <sliceName value="prescriptionTaskStatusReason" />
-      <short value="Prescription task status reason" />
-      <definition value="The status history within EPS is primarily a technical Status and the statusReason will reflect current clinical status of the order." />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory" />
-      </type>
-      <mustSupport value="true" />
-    </element>
     <element id="MedicationRequest.extension:NHSBSAprescriptionType">
       <path value="MedicationRequest.extension" />
       <sliceName value="NHSBSAprescriptionType" />
@@ -177,6 +166,16 @@
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation" />
       </type>
       <mustSupport value="true" />
+    </element>
+    <element id="MedicationRequest.extension:prescriptionStatusHistory">
+      <path value="MedicationRequest.extension" />
+      <sliceName value="prescriptionStatusHistory" />
+      <definition value="The status history within EPS is primarily a technical Status and the statusReason will reflect current clinical status of the order." />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionStatusHistory" />
+      </type>
+      <isModifier value="false" />
     </element>
     <element id="MedicationRequest.identifier">
       <path value="MedicationRequest.identifier" />
@@ -252,51 +251,12 @@
     </element>
     <element id="MedicationRequest.category.coding">
       <path value="MedicationRequest.category.coding" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="system" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="1" />
-      <max value="1" />
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassFHIR">
-      <path value="MedicationRequest.category.coding" />
-      <sliceName value="patientClassFHIR" />
       <max value="1" />
       <binding>
         <strength value="required" />
         <valueSet value="https://fhir.nhs.uk/ValueSet/DM-medicationrequest-category" />
       </binding>
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassFHIR.system">
-      <path value="MedicationRequest.category.coding.system" />
-      <min value="1" />
-      <fixedUri value="http://terminology.hl7.org/CodeSystem/medicationrequest-category" />
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassFHIR.code">
-      <path value="MedicationRequest.category.coding.code" />
-      <min value="1" />
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassUK">
-      <path value="MedicationRequest.category.coding" />
-      <sliceName value="patientClassUK" />
-      <max value="1" />
-      <binding>
-        <strength value="required" />
-        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-medicationrequest-category" />
-      </binding>
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassUK.system">
-      <path value="MedicationRequest.category.coding.system" />
-      <min value="1" />
-      <fixedUri value="https://fhir.nhs.uk/CodeSystem/medicationrequest-category" />
-    </element>
-    <element id="MedicationRequest.category.coding:patientClassUK.code">
-      <path value="MedicationRequest.category.coding.code" />
-      <min value="1" />
     </element>
     <element id="MedicationRequest.medication[x]">
       <path value="MedicationRequest.medication[x]" />
@@ -423,16 +383,6 @@
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation" />
       </type>
       <mustSupport value="true" />
-    </element>
-    <element id="MedicationRequest.basedOn.extension:orignalPrescriptionId">
-      <path value="MedicationRequest.basedOn.extension" />
-      <sliceName value="orignalPrescriptionId" />
-      <definition value="The original prescription id, used in repeats. This is taken from the same extension in the original MedicationRequest.groupIdentifier.&#xD;&#xA;```json&#xD;&#xA;  &quot;extension&quot;:  [&#xD;&#xA;        {&#xD;&#xA;            &quot;url&quot;: &quot;https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionId&quot;,&#xD;&#xA;            &quot;valueIdentifier&quot;: {&#xD;&#xA;                &quot;system&quot;: &quot;https://fhir.nhs.uk/Id/prescription&quot;,&#xD;&#xA;                &quot;value&quot;: &quot;ad945a29-85f8-439a-b590-6789719adc16&quot;&#xD;&#xA;            }&#xD;&#xA;        }&#xD;&#xA;    ],&#xD;&#xA;```" />
-      <type>
-        <code value="Extension" />
-        <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PrescriptionId" />
-      </type>
-      <isModifier value="false" />
     </element>
     <element id="MedicationRequest.groupIdentifier">
       <path value="MedicationRequest.groupIdentifier" />
