@@ -497,6 +497,10 @@
         <profile value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason" />
       </type>
       <isModifier value="false" />
+      <binding>
+        <strength value="required" />
+        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-MedicationDispense-Status-Reason" />
+      </binding>
     </element>
     <element id="Claim.item.detail.sequence">
       <path value="Claim.item.detail.sequence" />
