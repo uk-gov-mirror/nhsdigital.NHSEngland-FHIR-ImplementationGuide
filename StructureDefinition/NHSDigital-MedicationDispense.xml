@@ -85,16 +85,13 @@
         <code value="CodeableConcept" />
       </type>
       <mustSupport value="true" />
+      <binding>
+        <strength value="required" />
+        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-medicationdispense-status-reason" />
+      </binding>
     </element>
     <element id="MedicationDispense.statusReason[x].coding">
       <path value="MedicationDispense.statusReason[x].coding" />
-      <slicing>
-        <discriminator>
-          <type value="value" />
-          <path value="system" />
-        </discriminator>
-        <rules value="open" />
-      </slicing>
       <min value="1" />
     </element>
     <element id="MedicationDispense.statusReason[x].coding.system">
@@ -108,19 +105,6 @@
     <element id="MedicationDispense.statusReason[x].coding.display">
       <path value="MedicationDispense.statusReason[x].coding.display" />
       <min value="1" />
-    </element>
-    <element id="MedicationDispense.statusReason[x].coding:notDispensedStatusReason">
-      <path value="MedicationDispense.statusReason[x].coding" />
-      <sliceName value="notDispensedStatusReason" />
-      <mustSupport value="true" />
-      <binding>
-        <strength value="required" />
-        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-medicationdispense-status-reason" />
-      </binding>
-    </element>
-    <element id="MedicationDispense.statusReason[x].coding:notDispensedStatusReason.system">
-      <path value="MedicationDispense.statusReason[x].coding.system" />
-      <fixedUri value="https://fhir.nhs.uk/CodeSystem/medicationdispense-status-reason" />
     </element>
     <element id="MedicationDispense.category.coding.system">
       <path value="MedicationDispense.category.coding.system" />
