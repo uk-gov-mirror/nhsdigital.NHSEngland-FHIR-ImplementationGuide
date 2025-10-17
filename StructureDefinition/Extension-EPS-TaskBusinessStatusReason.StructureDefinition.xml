@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="7a8fe1be-015a-46b9-9f86-92ee25a014f9" />
+  <id value="7a8fe1be-015a-46b9-9f86-92ee25a014f9"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason" />
   <name value="ExtensionEPSTaskBusinessStatusReason" />
   <status value="draft" />
@@ -19,10 +19,6 @@
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension" />
   <derivation value="constraint" />
   <differential>
-    <element id="Extension.extension">
-      <path value="Extension.extension" />
-      <max value="0" />
-    </element>
     <element id="Extension.url">
       <path value="Extension.url" />
       <fixedUri value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-TaskBusinessStatusReason" />
@@ -33,10 +29,6 @@
       <type>
         <code value="Coding" />
       </type>
-      <binding>
-        <strength value="required" />
-        <valueSet value="https://fhir.nhs.uk/ValueSet/DM-MedicationDispense-Status-Reason" />
-      </binding>
     </element>
     <element id="Extension.value[x].system">
       <path value="Extension.value[x].system" />
