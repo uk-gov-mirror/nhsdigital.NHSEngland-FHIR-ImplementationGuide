@@ -2,11 +2,11 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="NHSDigital-MedicationRequest" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest" />
-  <version value="1.1.0" />
+  <version value="1.1.1" />
   <name value="NHSDigitalMedicationRequest" />
   <title value="NHS Digital MedicationRequest" />
   <status value="draft" />
-  <date value="2025-10-15T15:46:00+00:00" />
+  <date value="2025-11-21T00:00:00+00:00" />
   <publisher value="NHS England" />
   <contact>
     <name value="NHS England" />
@@ -56,8 +56,8 @@
       <constraint>
         <key value="eps-9" />
         <severity value="warning" />
-        <human value="dispenseRequest.numberOfRepeatsAllowed should be populated for continuous and continuous-repeat-dispensing MedicationRequests." />
-        <expression value="(courseOfTherapyType.coding.code.startsWith('acute')) or  (courseOfTherapyType.coding.code.startsWith('continuous') and dispenseRequest.exists() and dispenseRequest.numberOfRepeatsAllowed.exists())" />
+        <human value="dispenseRequest.numberOfRepeatsAllowed should be populated for continuous-repeat-dispensing MedicationRequests." />
+        <expression value="(courseOfTherapyType.coding.code.startsWith('acute') or courseOfTherapyType.coding.code = 'continuous') or  (courseOfTherapyType.coding.code.startsWith('continuous-repeat-dispensing') and dispenseRequest.exists() and dispenseRequest.numberOfRepeatsAllowed.exists())" />
       </constraint>
       <constraint>
         <key value="eps-10" />
@@ -70,12 +70,6 @@
         <severity value="error" />
         <human value="For continuous-repeat-dispensing (intent=reflex-order) or continous orders, numberOfRepeatsAllowed must be empty or equal to 0" />
         <expression value="(courseOfTherapyType.coding.code = 'acute') or (courseOfTherapyType.coding.code = 'continuous-repeat-dispensing' and intent !='reflex-order') or ((courseOfTherapyType.coding.code = 'continuous' or (courseOfTherapyType.coding.code = 'continuous-repeat-dispensing' and intent ='reflex-order')) and (dispenseRequest.numberOfRepeatsAllowed.exists().not() or (dispenseRequest.numberOfRepeatsAllowed.exists() and dispenseRequest.numberOfRepeatsAllowed = 0)))" />
-      </constraint>
-      <constraint>
-        <key value="eps-12" />
-        <severity value="warning" />
-        <human value="For continuous issues basedOn should be populated" />
-        <expression value="(courseOfTherapyType.coding.code = 'acute') or (courseOfTherapyType.coding.code = 'continuous-repeat-dispensing') or (courseOfTherapyType.coding.code = 'continuous' and dispenseRequest.exists() and basedOn.exists())" />
       </constraint>
       <constraint>
         <key value="eps-13" />
