@@ -57,7 +57,7 @@
         <key value="eps-9" />
         <severity value="warning" />
         <human value="dispenseRequest.numberOfRepeatsAllowed should be populated for continuous-repeat-dispensing MedicationRequests." />
-        <expression value="(courseOfTherapyType.coding.code.startsWith('acute') or courseOfTherapyType.coding.code.startsWith('continuous')) or  (courseOfTherapyType.coding.code.startsWith('continuous-repeat-dispensing') and dispenseRequest.exists() and dispenseRequest.numberOfRepeatsAllowed.exists())" />
+        <expression value="(courseOfTherapyType.coding.code.startsWith('acute') or courseOfTherapyType.coding.code = 'continuous') or  (courseOfTherapyType.coding.code.startsWith('continuous-repeat-dispensing') and dispenseRequest.exists() and dispenseRequest.numberOfRepeatsAllowed.exists())" />
       </constraint>
       <constraint>
         <key value="eps-10" />
