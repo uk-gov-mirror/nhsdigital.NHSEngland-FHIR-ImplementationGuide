@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="57b28237-5361-46f2-80a5-69072e3aaa5b"/>
+  <id value="57b28237-5361-46f2-80a5-69072e3aaa5b" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest-CodeableConcept" />
   <name value="NHSDigitalMedicationRequestCodeableConcept" />
   <status value="draft" />
@@ -22,10 +22,10 @@
       </slicing>
       <min value="1" />
     </element>
-    <element id="CodeableConcept.coding:SNOMED">
+    <element id="CodeableConcept.coding:NHSDigital-MedicationRequest-Code">
       <path value="CodeableConcept.coding" />
-      <sliceName value="SNOMED" />
-      <short value="Digital Medicine Medication Code AMP or VMP SNOMED CT Must be present" />
+      <sliceName value="NHSDigital-MedicationRequest-Code" />
+      <short value="Digital Medicine Medication Code AMP or VMP Must be present" />
       <min value="1" />
       <max value="1" />
       <binding>
@@ -34,12 +34,11 @@
         <valueSet value="https://fhir.nhs.uk/ValueSet/NHSDigital-MedicationRequest-Code" />
       </binding>
     </element>
-    <element id="CodeableConcept.coding:SNOMED.system">
+    <element id="CodeableConcept.coding:NHSDigital-MedicationRequest-Code.system">
       <path value="CodeableConcept.coding.system" />
       <min value="1" />
-      <fixedUri value="http://snomed.info/sct" />
     </element>
-    <element id="CodeableConcept.coding:SNOMED.code">
+    <element id="CodeableConcept.coding:NHSDigital-MedicationRequest-Code.code">
       <path value="CodeableConcept.coding.code" />
       <min value="1" />
     </element>

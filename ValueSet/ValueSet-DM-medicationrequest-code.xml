@@ -27,5 +27,21 @@
                 <value value="(^999000541000001108 |National Health Service dictionary of medicines and devices actual medicinal product simple reference set| OR ^999000561000001109 |National Health Service dictionary of medicines and devices virtual medicinal product simple reference set|)" />
             </filter>
         </include>
+        <include>
+            <system value="https://dmd.nhs.uk"/>
+            <filter>
+                <property value="parent"/>
+                <op value="="/>
+                <value value="VMP"/>
+            </filter>
+        </include>
+        <include>
+            <system value="https://dmd.nhs.uk"/>
+            <filter>
+                <property value="parent"/>
+                <op value="="/>
+                <value value="AMP"/>
+            </filter>
+        </include>
     </compose>
 </ValueSet>
