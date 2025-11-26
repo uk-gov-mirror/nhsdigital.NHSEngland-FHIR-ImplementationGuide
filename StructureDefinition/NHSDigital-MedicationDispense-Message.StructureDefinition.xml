@@ -10,6 +10,13 @@
   <baseDefinition value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationDispense" />
   <derivation value="constraint" />
   <differential>
+    <element id="MedicationDispense.performer.actor">
+      <path value="MedicationDispense.performer.actor" />
+      <type>
+        <code value="Reference" />
+        <aggregation value="contained" />
+      </type>
+    </element>
     <element id="MedicationDispense.authorizingPrescription">
       <path value="MedicationDispense.authorizingPrescription" />
       <type>
