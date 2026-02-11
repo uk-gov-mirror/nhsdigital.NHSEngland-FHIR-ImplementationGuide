@@ -5,11 +5,11 @@
     <system value="https://fhir.nhs.uk/identifier/CodeSystem" />
     <value value="message-events" />
   </identifier>
-  <version value="1.0.19" />
+  <version value="1.0.20" />
   <name value="NHSDigitalMessageEvent" />
   <title value="Message Events" />
   <status value="draft" />
-  <date value="2022-03-25" />
+  <date value="2026-02-11" />
   <publisher value="NHS Digital" />
   <contact>
     <name value="NHS Digital" />
@@ -107,5 +107,10 @@
     <code value="unsolicited-action" />
     <display value="Unsolicited actions" />
     <definition value="Unsolicited actions using FHIR Task" />
+  </concept>
+  <concept>
+    <code value="nhshco-hc-complete-1-ack-1" />
+    <display value="NHS Health Check online service event" />
+    <definition value="Digital Health Check ACK event" />
   </concept>
 </CodeSystem>
