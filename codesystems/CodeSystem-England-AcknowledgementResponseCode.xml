@@ -1,0 +1,63 @@
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="England-AcknowledgementFrameworkResponseCode" />
+  <url value="https://fhir.nhs.uk/CodeSystem/AcknowledgementFrameworkResponseCode" />
+  <version value="0.1.0" />
+  <name value="EnglandAcknowledgementFrameworkResponseCode" />
+  <title value="England Acknowledgement Framework Response Code" />
+  <status value="draft" />
+  <date value="2026-03-03" />
+  <publisher value="NHS England" />
+  <contact>
+    <name value="NHS England" />
+    <telecom>
+      <system value="email" />
+      <value value="interoperabilityteam@nhs.net" />
+      <use value="work" />
+      <rank value="1" />
+    </telecom>
+  </contact>
+  <description value="A set of codes that identifies the Error Codes which can be used in Acknowledgements." />
+  <copyright value="Copyright © 2026+ NHS England Licensed under the Apache License, Version 2.0 (the \&quot;License\&quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \&quot;AS IS\&quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7® FHIR® standard Copyright © 2011+ HL7 The HL7® FHIR® standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html." />
+  <caseSensitive value="true" />
+  <content value="complete" />
+  <concept>
+    <code value="TECHNICAL_SUCCESS" />
+    <display value="Request successfully received." />
+    <definition value="Request successfully received and no technical issues were identified." />
+  </concept>
+  <concept>
+    <code value="BUSINESS_SUCCESS" />
+    <display value="Business request successfully actioned." />
+    <definition value="A person has successfully actioned the request." />
+  </concept>
+  <concept>
+    <code value="BUSINESS_FAIL" />
+    <display value="Business request not actioned." />
+    <definition value="A person has declined to action the request." />
+  </concept>
+  <concept>
+    <code value="BUSINESS_FAIL_DATA_INAPPROPRIATE" />
+    <display value="Data is inappropriate." />
+    <definition value="The data is nonsensical, dubious, contradictory, uses a foreign language, or other similar issues." />
+  </concept>
+  <concept>
+    <code value="BUSINESS_FAIL_RECIPIENT_INAPPROPRIATE" />
+    <display value="Recipient is inappropriate." />
+    <definition value="The recipient of the request cannot, or should not, action the request." />
+  </concept>
+  <concept>
+    <code value="PATIENT_NOT_KNOWN" />
+    <display value="Patient is not known or registered at this clinical setting." />
+    <definition value="Patient is not known or registered at this clinical setting." />
+  </concept>
+  <concept>
+    <code value="PATIENT_PREVIOUSLY_KNOWN" />
+    <display value="Patient is no longer at this clinical setting." />
+    <definition value="Patient is no longer at this clinical setting." />
+  </concept>
+  <concept>
+    <code value="PATIENT_KNOWN_AND_DECEASED" />
+    <display value="Patient is known at this clinical setting but has recently deceased." />
+    <definition value="Patient is known at this clinical setting but has recently deceased." />
+  </concept>
+</CodeSystem>
