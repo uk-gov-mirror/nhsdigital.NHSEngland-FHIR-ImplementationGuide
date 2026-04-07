@@ -1,0 +1,69 @@
+<MedicationRequest xmlns="http://hl7.org/fhir">
+ <id value="MedicationRequest-Prescription-Example" />
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-PendingCancellation">
+  <valueBoolean value="false" />
+ </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation">
+  <extension url="dispenseStatus">
+   <valueCoding>
+    <system value="https://fhir.nhs.uk/CodeSystem/medicationdispense-type" />
+    <code value="0008" />
+    <display value="Item with dispenser" />
+   </valueCoding>
+  </extension>
+ </extension>
+ <identifier>
+  <system value="https://fhir.nhs.uk/Id/prescription-order-item-number" />
+  <value value="a54219b8-f741-4c47-b662-e4f8dfa49ab6" />
+ </identifier>
+ <status value="active" />
+ <statusReason>
+  <coding>
+   <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-reason" />
+   <code value="0004" />
+   <display value="Clinical grounds" />
+  </coding>
+ </statusReason>
+ <intent value="reflex-order" />
+ <medicationCodeableConcept>
+  <coding>
+   <system value="http://snomed.info/sct" />
+   <code value="39720311000001101" />
+   <display value="Paracetamol 500mg soluble tablets" />
+  </coding>
+ </medicationCodeableConcept>
+ <subject>
+  <reference value="Patient/Patient-StaceyTwitchett-Example" />
+  <identifier>
+   <system value="https://fhir.nhs.uk/Id/nhs-number" />
+   <value value="5839945242" />
+  </identifier>
+ </subject>
+ <courseOfTherapyType>
+  <coding>
+   <system value="http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy" />
+   <code value="continuous-repeat-dispensing" />
+   <display value="Continuous long term (repeat dispensing)" />
+  </coding>
+ </courseOfTherapyType>
+ <dosageInstruction>
+  <text value="Take two tablets three times a day." />
+ </dosageInstruction>
+ <dispenseRequest>
+  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-DM-PerformerSiteType">
+   <valueCoding>
+    <system value="https://fhir.nhs.uk/CodeSystem/dispensing-site-preference" />
+    <code value="P1" />
+   </valueCoding>
+  </extension>
+  <quantity>
+   <value value="30" />
+   <unit value="dose" />
+   <system value="http://snomed.info/sct" />
+   <code value="3317411000001100" />
+  </quantity>
+ </dispenseRequest>
+ <substitution>
+  <allowedBoolean value="false" />
+ </substitution>
+</MedicationRequest>
