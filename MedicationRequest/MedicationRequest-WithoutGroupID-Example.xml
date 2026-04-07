@@ -3,6 +3,14 @@
  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-PendingCancellation">
   <valueBoolean value="false" />
  </extension>
+ <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-RepeatInformation">
+  <extension url="numberOfRepeatsAllowed">
+   <valueInteger value="5" />
+  </extension>
+  <extension url="numberOfRepeatsIssued">
+   <valueInteger value="2" />
+  </extension>
+ </extension>
  <extension url="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingInformation">
   <extension url="dispenseStatus">
    <valueCoding>
