@@ -50,7 +50,7 @@
  </subject>
  <courseOfTherapyType>
   <coding>
-   <system value="http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy" />
+   <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-course-of-therapy" />
    <code value="continuous-repeat-dispensing" />
    <display value="Continuous long term (repeat dispensing)" />
   </coding>
