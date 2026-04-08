@@ -26,13 +26,6 @@
   <value value="a54219b8-f741-4c47-b662-e4f8dfa49ab6" />
  </identifier>
  <status value="active" />
- <statusReason>
-  <coding>
-   <system value="https://fhir.nhs.uk/CodeSystem/medicationrequest-status-reason" />
-   <code value="0004" />
-   <display value="Clinical grounds" />
-  </coding>
- </statusReason>
  <intent value="reflex-order" />
  <medicationCodeableConcept>
   <coding>
