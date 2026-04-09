@@ -5,7 +5,7 @@
   "dependencies": {
     "hl7.fhir.r4.core": "4.0.1",
     "fhir.r4.ukcore.stu3.currentbuild": "0.0.3-pre-release",
-    "fhir.r4.nhsengland.programme": "0.23.4-pre-release"
+    "fhir.r4.nhsengland.programme": "0.23.5-pre-release"
   },
   "fhirVersions": [
     "4.0.1"
