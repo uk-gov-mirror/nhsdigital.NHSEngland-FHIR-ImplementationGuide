@@ -52,9 +52,9 @@
     <parameter>
         <name value="agent"></name>
         <use value="in"></use>
-        <min value="1"></min>
+        <min value="0"></min>
         <max value="1"></max>
-        <documentation value="The professional submitting the release request"></documentation>
+        <documentation value="The professional submitting the release request, required for user-initiated release requests, omitted for unattended requests"></documentation>
         <type value="PractitionerRole"></type>
     </parameter>
     <parameter>
