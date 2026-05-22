@@ -8,7 +8,7 @@ on:
   push:
     branches: 
       - nhsdigital_main
-
+  
   pull_request:
     branches: 
       - nhsdigital_main
