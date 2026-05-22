@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="E51b65c95-9671-4c87-a892-419e8745fe1a" />
   <url value="https://fhir.nhs.uk/StructureDefinition/England-Slot" />
   <name value="EnglandSlot" />
   <status value="draft" />

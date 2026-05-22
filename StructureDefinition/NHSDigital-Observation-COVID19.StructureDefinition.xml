@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="df16016b-7c16-40e7-88d4-bc22b3dcb83f" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Observation-COVID19" />
   <name value="NHSDigitalObservationCOVID19" />
   <status value="draft" />

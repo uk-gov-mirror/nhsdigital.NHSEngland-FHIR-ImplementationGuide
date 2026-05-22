@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="bf5f35d6-6338-4e61-9715-82735311f14e" />
   <url value="https://fhir.nhs.uk/StructureDefinition/England-Parameters-SubscriptionStatus" />
   <name value="EnglandParametersSubscriptionStatus" />
   <status value="draft" />

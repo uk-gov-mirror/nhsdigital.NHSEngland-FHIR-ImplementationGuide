@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="5f2b68b2-b510-4218-8690-d789de7c567f" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-Prescription" />
   <name value="ExtensionEPSPrescription" />
   <status value="draft" />

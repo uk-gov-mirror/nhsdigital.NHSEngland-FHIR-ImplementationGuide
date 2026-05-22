@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="2ffbe0d7-11a9-44fe-9e76-347b07dd85a9"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-NHSDigital-CapabilityStatement-Examples" />
   <name value="ExtensionCapabilityStatementExamples" />
   <status value="draft" />

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="7dfce760-2c9b-45a5-bff5-504a3ec9bcf0" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-PractitionerRole-SDS" />
   <name value="NHSDigitalPractitionerRoleSDS" />
   <status value="draft" />

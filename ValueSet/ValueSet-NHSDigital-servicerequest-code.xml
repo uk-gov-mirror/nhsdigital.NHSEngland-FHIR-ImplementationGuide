@@ -1,9 +1,10 @@
 <ValueSet xmlns="http://hl7.org/fhir">
+<id value="8ebd4ece-c4fc-4444-a317-187f9ab86046"/>
     <url value="https://fhir.nhs.uk/ValueSet/NHSDigital-servicerequest-code" />
     <version value="1.0.0" />
     <name value="ServiceRequestCode" />
 	<title value="ServiceRequestCode" />
-    <status value="active" />
+    <status value="draft" />
 	<date value="2022-10-19T10:16:00+00:00" />
 	<publisher value="NHS Digital" />
     <contact>

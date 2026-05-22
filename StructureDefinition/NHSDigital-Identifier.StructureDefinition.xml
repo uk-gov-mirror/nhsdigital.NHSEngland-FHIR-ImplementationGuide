@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+ <id value="b088c85d-53a0-4927-be54-fcf295ff53b1" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Identifier" />
   <name value="NHSDigitalIdentifier" />
   <status value="draft" />

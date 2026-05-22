@@ -27,6 +27,7 @@
     "group": [
         {
             "source": "https://fhir.nhs.uk/CodeSystem/prescription-type",
+            "sourceVersion": "1.2.0",
             "target": "https://fhir.nhs.uk/CodeSystem/mim-organisation-type",
             "element": [
                 {

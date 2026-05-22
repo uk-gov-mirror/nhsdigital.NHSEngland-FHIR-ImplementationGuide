@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="db6578cd-cc97-4dda-9484-ace683282cb3" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-PractitionerRole-EPSLegal" />
   <name value="NHSDigitalPractitionerRoleEPSLegal" />
   <status value="draft" />

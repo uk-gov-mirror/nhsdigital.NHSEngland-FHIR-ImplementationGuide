@@ -1,6 +1,6 @@
 {
   "resourceType": "StructureMap",
-  "id": "3",
+  "id": "6ef773ec-112e-4baf-a18b-1e54029c8cb9",
   "status": "draft",
   "meta": {
     "versionId": "1",

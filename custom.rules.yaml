@@ -1,0 +1,34 @@
+- action: parse
+  name: parse-fhir-resources 
+  status: "Checking if all FHIR Resource files can be parsed"
+  files:
+    - /**/*.json
+    - "!package.json"
+    - "!*.*"
+    - "!.github/*.*"
+    - "!documents/*.*"
+    - "!Diagrams/*.*"
+ 
+- name: resource-validation
+  status: "Validating resources against the FHIR standard and their profiles"  
+  action: validate
+  category: Resource
+  suppress: 
+        - 6005
+        - eld-16
+        - ref-1
+        - dom-6
+        - 1012 #ref-1
+        - 4005 #dom-6
+        - CONFIG #errors in dependencies e.g. loops, outdated, pre-release
+        - 6006 #failure to contact term service
+        - 1030 #reference loop
+        - 4009 #missing extensions
+ 
+- action: unique
+  name: unique-canonicals
+  status: "Checking if all StructureDefinitions have a unique canonical"
+  category: StructureDefinition
+  unique: url 
+
+# - include: manifest

@@ -31,7 +31,6 @@
     "system": false,
     "type": true,
     "instance": false,
-    "outputProfile": "https://fhir.nhs.uk/StructureDefinition/NHSDigital-OperationOutcome",
     "parameter": [
         {
             "name": "identifier",

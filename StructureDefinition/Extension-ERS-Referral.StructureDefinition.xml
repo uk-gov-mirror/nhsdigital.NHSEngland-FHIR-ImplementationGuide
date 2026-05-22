@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="45b632bd-bfdb-45ca-971c-3f097e523933"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-ERS-Referral" />
   <name value="ExtensionERSAdviceAndGuidance" />
   <status value="draft" />

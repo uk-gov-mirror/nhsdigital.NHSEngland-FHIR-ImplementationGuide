@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="b57139c8-c8d5-45c5-9554-8e349cb732b2" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Condition" />
   <name value="NHSDigitalCondition" />
   <status value="draft" />

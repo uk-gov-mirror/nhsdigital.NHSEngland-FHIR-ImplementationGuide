@@ -28,8 +28,6 @@
     "system": false,
     "type": false,
     "instance": true,
-    "inputProfile": "https://fhir.nhs.uk/StructureDefinition/NHSDigital-Task",
-    "outputProfile": "https://fhir.nhs.uk/StructureDefinition/NHSDigital-OperationOutcome",
     "parameter":  [
         {
             "name": "content",
