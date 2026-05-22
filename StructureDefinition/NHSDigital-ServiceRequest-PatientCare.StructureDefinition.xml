@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="b6f026e3-290c-4811-956b-9f728114762a" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-ServiceRequest-PatientCare" />
   <name value="NHSDigitalServiceRequestPatientCare" />
   <status value="draft" />

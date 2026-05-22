@@ -7,20 +7,17 @@
   <fhirVersion value="4.0.1" />
   <kind value="logical" />
   <abstract value="false" />
-  <type value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Logical-Event" />
+  <type value="https://fhir.nhs.uk/StructureDefinition/NHSDigitalLogicalEvent" />
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Element" />
   <derivation value="specialization" />
   <differential>
-    <element id="NHSDigital-Logical-Event">
-      <path value="NHSDigital-Logical-Event" />
-      <min value="0" />
-      <max value="*" />
-      <type>
-        <code value="Element" />
-      </type>
-    </element>
-    <element id="NHSDigital-Logical-Event.identifier">
-      <path value="NHSDigital-Logical-Event.identifier" />
+    <element id ="NHSDigitalLogicalEvent" >
+        <path value="NHSDigitalLogicalEvent" />
+        <min value="0" />
+        <max value="1" />
+      </element>
+    <element id="NHSDigitalLogicalEvent.identifier">
+      <path value="NHSDigitalLogicalEvent.identifier" />
       <short value="Business Identifier for {{title}}" />
       <min value="1" />
       <max value="*" />
@@ -29,18 +26,17 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/Identifier" />
       </type>
     </element>
-    <element id="NHSDigital-Logical-Event.status">
-      <path value="NHSDigital-Logical-Event.status" />
+    <element id="NHSDigitalLogicalEvent.status">
+      <path value="NHSDigitalLogicalEvent.status" />
       <short value="Event status" />
       <min value="1" />
       <max value="1" />
       <type>
         <code value="code" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/code" />
       </type>
     </element>
-    <element id="NHSDigital-Logical-Event.code">
-      <path value="NHSDigital-Logical-Event.code" />
+    <element id="code">
+      <path value="NHSDigitalLogicalEvent.code" />
       <short value="What was done (recommended)" />
       <min value="0" />
       <max value="1" />
@@ -49,8 +45,8 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/CodeableConcept" />
       </type>
     </element>
-    <element id="NHSDigital-Logical-Event.subject">
-      <path value="NHSDigital-Logical-Event.subject" />
+    <element id="NHSDigitalLogicalEvent.subject">
+      <path value="NHSDigitalLogicalEvent.subject" />
       <min value="1" />
       <max value="1" />
       <type>
@@ -58,8 +54,8 @@
         <targetProfile value="https://fhir.hl7.org.uk/StructureDefinition/UKCore-Patient" />
       </type>
     </element>
-    <element id="NHSDigital-Logical-Event.encounter">
-      <path value="NHSDigital-Logical-Event.encounter" />
+    <element id="NHSDigitalLogicalEvent.encounter">
+      <path value="NHSDigitalLogicalEvent.encounter" />
       <short value="Encounter created as part of (recommended)" />
       <min value="0" />
       <max value="1" />
@@ -68,13 +64,13 @@
         <targetProfile value="https://fhir.hl7.org.uk/StructureDefinition/UKCore-Encounter" />
       </type>
     </element>
-    <element id="NHSDigital-Logical-Event.performer">
-      <path value="NHSDigital-Logical-Event.performer" />
+    <element id="performer">
+      <path value="NHSDigitalLogicalEvent.performer" />
       <min value="1" />
       <max value="*" />
       <type>
-        <code value="BackboneElement" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/BackboneElement" />
+        <code value="Reference" />
+        <targetProfile value="https://fhir.hl7.org.uk/StructureDefinition/Practitioner" />
       </type>
     </element>
   </differential>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="fa026fff-f810-4165-b6ad-3ca4af363376" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Task-PatientCare" />
   <name value="NHSDigitalTaskPatientCare" />
   <status value="draft" />

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="d04c8b95-f099-4a5a-9cb3-4e7cd118a29e" />
   <url value="https://fhir.nhs.uk.uk/StructureDefinition/NHSDigital-Range" />
   <name value="NHSDigitalRange" />
   <status value="draft" />

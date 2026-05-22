@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="e35e53e1-1b57-405f-a616-cf92e1872766" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Dosage" />
   <name value="NHSDigitalDosage" />
   <status value="draft" />

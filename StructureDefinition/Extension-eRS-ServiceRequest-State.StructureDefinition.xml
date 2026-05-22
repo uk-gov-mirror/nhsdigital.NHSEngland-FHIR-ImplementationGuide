@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="8910f758-abaa-4dd6-8020-b7651d7d3365"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-eRS-ServiceRequest-State" />
   <name value="ExtensionNHSDigitaleRSReferralState" />
   <status value="draft" />

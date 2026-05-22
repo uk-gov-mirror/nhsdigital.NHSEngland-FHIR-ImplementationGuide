@@ -22,11 +22,6 @@
   <include>
    <system value="https://fhir.nhs.uk/CodeSystem/prescription-type" />
    <version value="1.2.0" />
-   <filter>
-    <property value="deprecated" />
-    <op value="exists" />
-    <value value="false" />
-   </filter>
   </include>
  </compose>
  <expansion>

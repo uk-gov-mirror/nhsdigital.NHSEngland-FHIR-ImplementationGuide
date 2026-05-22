@@ -1,5 +1,6 @@
 {
   "resourceType": "StructureDefinition",
+  "id":"a0ba25a0-fb12-40b7-9c62-7fce10f128bf",
   "url": "https://fhir.nhs.uk/StructureDefinition/NHSDigital-ServiceRequest",
   "name": "NHSDigitalServiceRequest",
   "status": "draft",

@@ -1,4 +1,5 @@
 <ValueSet xmlns="http://hl7.org/fhir">
+<id value="8ebd4ece-c4fc-4444-a317-187f9ab86046"/>
     <url value="https://fhir.nhs.uk/ValueSet/NHSDigital-servicerequest-code" />
     <version value="1.0.0" />
     <name value="ServiceRequestCode" />

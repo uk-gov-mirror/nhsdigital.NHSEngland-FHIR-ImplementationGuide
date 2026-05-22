@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="9642a572-0d97-44db-ae50-2566dff42c0a"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-MedicationRequest-Message" />
   <name value="NHSDigitalMedicationRequestMessage" />
   <status value="draft" />

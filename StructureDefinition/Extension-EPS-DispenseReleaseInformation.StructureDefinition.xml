@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="e7849210-55af-4ac3-a22f-c2b0f71c7136" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-EPS-DispensingReleaseInformation" />
   <name value="ExtensionEPSDispenseReleaseInformation" />
   <status value="draft" />
