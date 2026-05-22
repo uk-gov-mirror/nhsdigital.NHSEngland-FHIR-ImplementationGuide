@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="931147dc-ec2f-4ce8-a603-fe6652091ed0" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Flag" />
   <name value="NHSDigitalFlag" />
   <status value="draft" />

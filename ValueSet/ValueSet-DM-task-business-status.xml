@@ -2,10 +2,10 @@
 <ValueSet xmlns="http://hl7.org/fhir">
     <id value="9715939a-920c-48f0-876c-dcf9aff01f8b"/>
     <url value="https://fhir.nhs.uk/ValueSet/DM-task-business-status"/>
-    <version value="1.0.0"/>
+    <version value="1.0.1"/>
     <name value="EPSTaskBusinessPrescriptionStatus"/>
     <status value="retired"/>
-    <date value='2025-04-22' />
+    <date value='2026-05-12' />
     <publisher value='NHS England' />
     <contact>
         <name value='NHS England' />
@@ -15,10 +15,9 @@
             <use value='work' />
             <rank value='1' />
         </telecom>
-    </contact
->    
+    </contact>    
     <description
-        value="A set of codes used to identify the status of a prescription or the status of an item on a prescription. This ValueSet is a subset of [ValueSet-TaskMedicationRequestStatusReason](https://simplifier.net/NHSDigital/3c1b87e6-422d-4ed8-8372-ae3366ab5306/~overview). Hence, it is a duplicate and the need to o retire it." />
+        value="A set of codes used to identify the status of a prescription or the status of an item on a prescription. This ValueSet is a subset of [ValueSet-DM Prescription Task Status Reason](https://simplifier.net/NHSDigital/DM-PrescriptionTaskStatusReason/~overview). Hence, it is a duplicate and the need to o retire it." />
     <copyright value="Copyright &amp;#169; 2025+ NHS England Licensed under the Apache License, Version 2.0 (the \&amp;quot;License\&amp;quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \&amp;quot;AS IS\&amp;quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. HL7&amp;#174; FHIR&amp;#174; standard Copyright &amp;#169; 2011+ HL7 The HL7&amp;#174; FHIR&amp;#174; standard is used under the FHIR license. You may obtain a copy of the FHIR license at  https://www.hl7.org/fhir/license.html." />
     <compose>
         <include>

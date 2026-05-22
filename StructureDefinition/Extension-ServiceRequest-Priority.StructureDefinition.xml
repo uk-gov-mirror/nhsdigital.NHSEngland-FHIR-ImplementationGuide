@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="b536e1be-760c-4ee6-8901-642fb3a41cfc" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-ServiceRequest-Priority" />
   <name value="ExtensionServiceRequestPriority" />
   <status value="draft" />

@@ -2,6 +2,7 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="db6d872f-5bae-49df-908b-73540114c723" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Questionnaire" />
+  <version value="0.1.0" />
   <name value="NHSDigitalQuestionnaire" />
   <status value="draft" />
   <fhirVersion value="4.0.1" />

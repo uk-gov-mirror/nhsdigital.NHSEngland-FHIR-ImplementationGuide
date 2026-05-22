@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="69eddd42-9eb7-4f64-a431-1ca5d01e10a7" />
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-Portal-Link" />
   <name value="ExtensionPortalLink" />
   <status value="draft" />

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="995ef941-6629-4804-9a1b-4b3603ec13d8" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Location" />
   <name value="NHSDigitalLocation" />
   <status value="draft" />

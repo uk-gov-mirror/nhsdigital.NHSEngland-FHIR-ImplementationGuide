@@ -1,11 +1,12 @@
 {
 	"resourceType": "SearchParameter",
-	"url": "https://fhir.nhs.uk/SearchParameter/procedure-code",
 	"id": "baa6991f-73c2-4470-b99e-f678b13cd7bb",
+	"url": "https://fhir.nhs.uk/SearchParameter/procedure-code",
 	"name": "ProcedureCode",
 	"description": "How to search on procedure code extension in FHIR Immunization",
 	"base": [ "Immunization" ],
 	"status": "active",
 	"code": "group",
-	"type": "token"
+	"type": "token",
+	"expression": "Immunization.extension('https://fhir.nhs.uk/StructureDefinition/Extension-procedure-code').value"
 }

@@ -22,7 +22,7 @@
     <expression value="OperationOutcome" />
   </context>
   <type value="Extension" />
-  <baseDefinition value="https://fhir.nhs.uk/StructureDefinition/Extension-Spine-supportingInfo" />
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension" />
   <derivation value="constraint" />
   <differential>
     <element id="Extension">

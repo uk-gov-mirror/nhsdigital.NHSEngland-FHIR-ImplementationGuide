@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="ea113d7f-0740-4c80-8ad7-b81d80dbf871"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/Extension-NHSDigital-Account-code" />
   <name value="ExtensionNHSDigitalAccountCode" />
   <status value="draft" />

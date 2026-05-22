@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="eb5b4f09-d7f3-4f6c-8da8-e99f5621a7e0" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Patient-Minimal" />
   <name value="NHSDigitalPatientMinimal" />
   <status value="draft" />

@@ -10,12 +10,12 @@
     <title value="Patient Documents" />
     <status value="active" />
     <date value="2021-04-23" />
+    <description value="Used to exchange a clinical document. One of FHIR Binary or FHIR Bundle (type=document) is required. If a Binary is supplied a DocumentReference MUST also be supplied."/>
     <eventCoding>
         <system value="https://fhir.nhs.uk/CodeSystem/message-event" />
         <code value="document" />
         <display value="Document" />
     </eventCoding>
-    <description value="Used to exchange a clinical document. One of FHIR Binary or FHIR Bundle (type=document) is required. If a Binary is supplied a DocumentReference MUST also be supplied."/>
     <category value="consequence" />
     <focus>
         <code value="DocumentReference" />

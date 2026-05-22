@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="6baf8ac4-1c7e-4b5c-b70c-178f6b84411f"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Appointment" />
   <name value="NHSDigitalAppointment" />
   <status value="draft" />

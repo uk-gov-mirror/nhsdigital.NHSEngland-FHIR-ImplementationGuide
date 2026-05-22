@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="a876618d-c0be-484e-9002-12f45fb99eab"/>
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Binary" />
   <name value="NHSDigitalBinary" />
   <status value="draft" />

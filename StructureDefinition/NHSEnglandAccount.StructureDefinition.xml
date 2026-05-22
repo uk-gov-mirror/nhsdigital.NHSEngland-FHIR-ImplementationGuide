@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+<id value="b64ee556-609b-47be-a615-6bb1a46698d2" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSEngland-Account" />
   <name value="NHSEnglandAccount" />
   <status value="draft" />

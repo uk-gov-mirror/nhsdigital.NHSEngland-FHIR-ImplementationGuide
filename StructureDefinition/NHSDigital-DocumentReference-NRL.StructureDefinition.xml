@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
+ <id value="328f526e-ec94-4acd-9d3a-c1eb31adce7f" />
   <url value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-DocumentReference-NRL" />
   <name value="NHSDigitalDocumentReferenceNRL" />
   <status value="draft" />
