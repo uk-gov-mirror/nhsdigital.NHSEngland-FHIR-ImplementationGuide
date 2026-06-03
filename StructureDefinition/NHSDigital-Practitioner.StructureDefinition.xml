@@ -43,13 +43,6 @@
         <source value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Practitioner" />
       </constraint>
       <constraint>
-        <key value="prac-gmc" />
-        <severity value="warning" />
-        <human value="GMC must be of the format CNNNNNNN" />
-        <expression value="identifier.where(system='https://fhir.hl7.org.uk/Id/gmc-number').exists().not() or (identifier.where(system='https://fhir.hl7.org.uk/Id/gmc-number').exists()  and identifier.where(system='https://fhir.hl7.org.uk/Id/gmc-number').value.matches('^[C]{1}[0-9]{7}$'))" />
-        <source value="https://fhir.nhs.uk/StructureDefinition/NHSDigital-Practitioner" />
-      </constraint>
-      <constraint>
         <key value="prac-gphc" />
         <severity value="warning" />
         <human value="GPHC must be of the format NNNNNNN" />

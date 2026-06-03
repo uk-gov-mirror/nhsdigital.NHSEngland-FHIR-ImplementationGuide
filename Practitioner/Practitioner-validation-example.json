@@ -1,6 +1,6 @@
 {
   "resourceType": "Practitioner",
-  "id": "e7c2d218-f55c-4855-afd8-9134468b19db",
+  "id": "Practitioner-Validation-Example",
   "identifier": [
     {
       "system": "https://fhir.nhs.uk/Id/sds-user-id",
