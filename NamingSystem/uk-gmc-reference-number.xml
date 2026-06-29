@@ -2,13 +2,13 @@
 <NamingSystem xmlns="http://hl7.org/fhir">
     <id value="uk-gmc-reference-number"/>
     <name value="UKgmcreferencenumber"/>
-    <status value="draft"/>
+    <status value="retired"/>
     <kind value="identifier"/>
-    <date value="2022-07-28"/>
+    <date value="2026-06-29"/>
     <publisher value="NHS Digital"/>
     <responsible value="General Medical Council"/>
-    <description value="General Medical Council Reference Number. See [NHS Data Dictionary](https://www.datadictionary.nhs.uk/attributes/general_medical_council_reference_number.html)"/>
-    <usage value="A unique reference number, used to identify consultants"/>
+    <description value="General Medical Council Reference Number. Retired. It is a duplicate of [UK NamingSystem-GMC-Number](https://simplifier.net/guide/UKNamingSystems/Home/Identifiersystems/IndexofIdentifierNamingsystems?version=current#GMCNumber) in UK FHIR Community Assets."/>
+    <usage value="Retired. See [UK NamingSystem-GMC-Number](https://simplifier.net/guide/UKNamingSystems/Home/Identifiersystems/IndexofIdentifierNamingsystems?version=current#GMCNumber)"/>
     <uniqueId>
         <type value="uri"/>
         <value value="https://fhir.hl7.org.uk/Id/gmc-reference-number"/>
